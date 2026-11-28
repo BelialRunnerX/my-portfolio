@@ -1,0 +1,913 @@
+{
+  "seed": 4125,
+  "stack": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "metric_order": [
+    "AP",
+    "AUROC",
+    "false_alarm",
+    "fault_recall"
+  ],
+  "main": [
+    {
+      "split": "window",
+      "model": "scalar",
+      "scores": [
+        0.5845433597519325,
+        0.5649594907407407,
+        0.10416666666666667,
+        0.21006944444444445
+      ],
+      "ci": [
+        [
+          0.5301998232237444,
+          0.6659015866419238
+        ],
+        [
+          0.499360336492091,
+          0.6412790557484567
+        ],
+        [
+          0.055512152777777775,
+          0.1513020833333334
+        ],
+        [
+          0.1527777777777778,
+          0.2796440972222223
+        ]
+      ],
+      "threshold": 0.5673127937714384,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 192,
+      "units_train_test_overlap": 48,
+      "units_test": 48,
+      "parents_test": 192,
+      "validation_false_alarm": 0.09895833333333333
+    },
+    {
+      "split": "window",
+      "model": "spectrogram",
+      "scores": [
+        1.0,
+        1.0,
+        0.09722222222222222,
+        1.0
+      ],
+      "ci": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.9999999999999999,
+          1.0
+        ],
+        [
+          0.06770833333333333,
+          0.1284722222222222
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "threshold": 0.0264844293677871,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 192,
+      "units_train_test_overlap": 48,
+      "units_test": 48,
+      "parents_test": 192,
+      "validation_false_alarm": 0.09895833333333333
+    },
+    {
+      "split": "recording",
+      "model": "scalar",
+      "scores": [
+        0.5026907639746998,
+        0.44673213252314814,
+        0.10590277777777778,
+        0.16666666666666666
+      ],
+      "ci": [
+        [
+          0.34639413318302675,
+          0.6775880626900967
+        ],
+        [
+          0.28311907517636686,
+          0.5815597957640781
+        ],
+        [
+          0.02833543771043771,
+          0.17555263157894738
+        ],
+        [
+          0.07229691075514874,
+          0.2994349128540305
+        ]
+      ],
+      "threshold": 0.6178834795242689,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 0,
+      "units_train_test_overlap": 48,
+      "units_test": 48,
+      "parents_test": 48,
+      "validation_false_alarm": 0.09895833333333333
+    },
+    {
+      "split": "recording",
+      "model": "spectrogram",
+      "scores": [
+        0.4644529958837206,
+        0.49595510223765427,
+        0.10243055555555555,
+        0.034722222222222224
+      ],
+      "ci": [
+        [
+          0.32321133155206866,
+          0.7005198839767015
+        ],
+        [
+          0.3559053957231041,
+          0.6417118347104006
+        ],
+        [
+          0.02492324561403509,
+          0.18271780303030302
+        ],
+        [
+          0.0,
+          0.09363471673254287
+        ]
+      ],
+      "threshold": 0.9996707581187917,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 0,
+      "units_train_test_overlap": 48,
+      "units_test": 48,
+      "parents_test": 48,
+      "validation_false_alarm": 0.09895833333333333
+    },
+    {
+      "split": "unit",
+      "model": "scalar",
+      "scores": [
+        0.542097926818516,
+        0.5368290653935185,
+        0.024305555555555556,
+        0.06597222222222222
+      ],
+      "ci": [
+        [
+          0.43247773788709226,
+          0.6935954473520604
+        ],
+        [
+          0.4219190809461805,
+          0.6607913923852237
+        ],
+        [
+          0.0,
+          0.06597222222222222
+        ],
+        [
+          0.0068576388888888905,
+          0.13368055555555555
+        ]
+      ],
+      "threshold": 0.6051715723264137,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 0,
+      "units_train_test_overlap": 0,
+      "units_test": 12,
+      "parents_test": 48,
+      "validation_false_alarm": 0.09895833333333333
+    },
+    {
+      "split": "unit",
+      "model": "spectrogram",
+      "scores": [
+        0.4182645425995149,
+        0.4119978539737654,
+        0.2065972222222222,
+        0.046875
+      ],
+      "ci": [
+        [
+          0.3682009400737782,
+          0.5049494559018566
+        ],
+        [
+          0.28346821349344137,
+          0.5524595660927856
+        ],
+        [
+          0.07790798611111112,
+          0.3437934027777778
+        ],
+        [
+          0.001736111111111111,
+          0.10594618055555556
+        ]
+      ],
+      "threshold": 0.9848388433951025,
+      "test_positive": 576,
+      "train_positive": 1152,
+      "validation_positive": 576,
+      "parents_train_test_overlap": 0,
+      "units_train_test_overlap": 0,
+      "units_test": 12,
+      "parents_test": 48,
+      "validation_false_alarm": 0.09895833333333333
+    }
+  ],
+  "controls": {
+    "null": [
+      {
+        "split": "window",
+        "model": "scalar",
+        "scores": [
+          0.5856390682869272,
+          0.5642180266203703,
+          0.10590277777777778,
+          0.21875
+        ],
+        "ci": [
+          [
+            0.5295839079337922,
+            0.6689115743914723
+          ],
+          [
+            0.49689451617959113,
+            0.6396425600405093
+          ],
+          [
+            0.05724826388888889,
+            0.15625
+          ],
+          [
+            0.15967881944444443,
+            0.2883246527777778
+          ]
+        ],
+        "threshold": 0.5667452821914281,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "window",
+        "model": "spectrogram",
+        "scores": [
+          1.0,
+          1.0,
+          0.0920138888888889,
+          1.0
+        ],
+        "ci": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.9999999999999999,
+            1.0
+          ],
+          [
+            0.06419270833333333,
+            0.12152777777777778
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "threshold": 0.02759944110581437,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "scalar",
+        "scores": [
+          0.5025822143482024,
+          0.44728069540895066,
+          0.10590277777777778,
+          0.16319444444444445
+        ],
+        "ci": [
+          [
+            0.3422005000566818,
+            0.6768239479541184
+          ],
+          [
+            0.2788852894328734,
+            0.5813035836762689
+          ],
+          [
+            0.02833543771043771,
+            0.1754797149122807
+          ],
+          [
+            0.07192484051036684,
+            0.28301373106060607
+          ]
+        ],
+        "threshold": 0.6182436715534192,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "spectrogram",
+        "scores": [
+          0.4615598152813286,
+          0.49009572723765427,
+          0.109375,
+          0.041666666666666664
+        ],
+        "ci": [
+          [
+            0.3219932450816647,
+            0.692958023923017
+          ],
+          [
+            0.3424513902980699,
+            0.6502884283072378
+          ],
+          [
+            0.027625,
+            0.18984375
+          ],
+          [
+            0.0019798136645962734,
+            0.10120223978919635
+          ]
+        ],
+        "threshold": 0.9995495112943665,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "scalar",
+        "scores": [
+          0.5452075371095225,
+          0.5383813175154321,
+          0.020833333333333332,
+          0.04513888888888889
+        ],
+        "ci": [
+          [
+            0.4316324854755329,
+            0.6929182952311023
+          ],
+          [
+            0.4119799955391589,
+            0.6647029170283566
+          ],
+          [
+            0.0,
+            0.0625
+          ],
+          [
+            0.0,
+            0.09557291666666667
+          ]
+        ],
+        "threshold": 0.6172144588907786,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "spectrogram",
+        "scores": [
+          0.418813635469919,
+          0.41054205246913583,
+          0.1684027777777778,
+          0.043402777777777776
+        ],
+        "ci": [
+          [
+            0.3671326558524535,
+            0.5407482868609416
+          ],
+          [
+            0.28033560293692134,
+            0.5519820601851851
+          ],
+          [
+            0.052083333333333336,
+            0.3107638888888889
+          ],
+          [
+            0.001736111111111111,
+            0.09722222222222222
+          ]
+        ],
+        "threshold": 0.9867596309449651,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      }
+    ],
+    "no_stress": [
+      {
+        "split": "window",
+        "model": "scalar",
+        "scores": [
+          0.5836781381924503,
+          0.5667347849151234,
+          0.109375,
+          0.22395833333333334
+        ],
+        "ci": [
+          [
+            0.5236415307485686,
+            0.6701087361665283
+          ],
+          [
+            0.49763063030478394,
+            0.6424086582513503
+          ],
+          [
+            0.058984375,
+            0.1597222222222222
+          ],
+          [
+            0.16145833333333334,
+            0.2917100694444445
+          ]
+        ],
+        "threshold": 0.5656250007665006,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "window",
+        "model": "spectrogram",
+        "scores": [
+          1.0,
+          1.0,
+          0.11284722222222222,
+          1.0
+        ],
+        "ci": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.9999999999999999,
+            1.0
+          ],
+          [
+            0.078125,
+            0.14583333333333334
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "threshold": 0.020216305434115216,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "scalar",
+        "scores": [
+          0.47839555288970437,
+          0.435082706404321,
+          0.11458333333333333,
+          0.11631944444444445
+        ],
+        "ci": [
+          [
+            0.32774389891408456,
+            0.6619815547284535
+          ],
+          [
+            0.26918969039287943,
+            0.5572439415167122
+          ],
+          [
+            0.020738636363636365,
+            0.2064759700176367
+          ],
+          [
+            0.03203125,
+            0.22923460144927538
+          ]
+        ],
+        "threshold": 0.6233416165592668,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "spectrogram",
+        "scores": [
+          0.488887302937735,
+          0.5009132667824073,
+          0.1284722222222222,
+          0.07291666666666667
+        ],
+        "ci": [
+          [
+            0.33968265164987793,
+            0.7167142443279411
+          ],
+          [
+            0.3597596469255085,
+            0.646016779680381
+          ],
+          [
+            0.03649404761904762,
+            0.22074915824915828
+          ],
+          [
+            0.010404265873015872,
+            0.15286458333333336
+          ]
+        ],
+        "threshold": 0.9988409017913241,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "scalar",
+        "scores": [
+          0.5270078222459749,
+          0.5259391878858024,
+          0.08506944444444445,
+          0.14583333333333334
+        ],
+        "ci": [
+          [
+            0.42998346003084525,
+            0.7102056315026866
+          ],
+          [
+            0.3793741108458718,
+            0.6662356529706791
+          ],
+          [
+            0.013888888888888888,
+            0.16848958333333336
+          ],
+          [
+            0.034461805555555565,
+            0.27439236111111115
+          ]
+        ],
+        "threshold": 0.6051715723264137,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "spectrogram",
+        "scores": [
+          0.4431292915662289,
+          0.4551806037808642,
+          0.2309027777777778,
+          0.10416666666666667
+        ],
+        "ci": [
+          [
+            0.37767486550538965,
+            0.5936707497305955
+          ],
+          [
+            0.3119807490596065,
+            0.6148481204185957
+          ],
+          [
+            0.08498263888888889,
+            0.3906684027777778
+          ],
+          [
+            0.012109375,
+            0.2140625000000001
+          ]
+        ],
+        "threshold": 0.9848388433951025,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      }
+    ],
+    "alternate_seed": [
+      {
+        "split": "window",
+        "model": "scalar",
+        "scores": [
+          0.5869102447514798,
+          0.5992386429398148,
+          0.09895833333333333,
+          0.16493055555555555
+        ],
+        "ci": [
+          [
+            0.5325921491750731,
+            0.6764165428265968
+          ],
+          [
+            0.5402728045428241,
+            0.6724184389467591
+          ],
+          [
+            0.05381944444444445,
+            0.14587673611111113
+          ],
+          [
+            0.1041232638888889,
+            0.24305555555555555
+          ]
+        ],
+        "threshold": 0.5937903720253445,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "window",
+        "model": "spectrogram",
+        "scores": [
+          0.9999608369938572,
+          0.9999608169367283,
+          0.1267361111111111,
+          1.0
+        ],
+        "ci": [
+          [
+            0.999854258402828,
+            1.0
+          ],
+          [
+            0.9998551733699845,
+            1.0
+          ],
+          [
+            0.07977430555555555,
+            0.17712673611111113
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "threshold": 0.029439841336997806,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 192,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 192,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "scalar",
+        "scores": [
+          0.43807733402824617,
+          0.4282738956404321,
+          0.16666666666666666,
+          0.0642361111111111
+        ],
+        "ci": [
+          [
+            0.311499079935679,
+            0.6188663355774521
+          ],
+          [
+            0.26866089748542754,
+            0.5930209137421295
+          ],
+          [
+            0.041666666666666664,
+            0.3144836523125997
+          ],
+          [
+            0.0,
+            0.16341666666666668
+          ]
+        ],
+        "threshold": 0.7326939898448693,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "recording",
+        "model": "spectrogram",
+        "scores": [
+          0.6257253554695281,
+          0.5798852237654321,
+          0.05381944444444445,
+          0.19618055555555555
+        ],
+        "ci": [
+          [
+            0.41912483413145607,
+            0.790866003535106
+          ],
+          [
+            0.4386091375414765,
+            0.7379598780408902
+          ],
+          [
+            0.011574074074074073,
+            0.10503125
+          ],
+          [
+            0.041624999999999995,
+            0.3651462215320911
+          ]
+        ],
+        "threshold": 0.9999907933576525,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 48,
+        "units_test": 48,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "scalar",
+        "scores": [
+          0.4694733105970833,
+          0.4322615258487654,
+          0.07291666666666667,
+          0.06597222222222222
+        ],
+        "ci": [
+          [
+            0.378298825963914,
+            0.6146125148137811
+          ],
+          [
+            0.28578528886959875,
+            0.563664867259838
+          ],
+          [
+            0.017274305555555557,
+            0.15104166666666666
+          ],
+          [
+            0.02031250000000001,
+            0.13194444444444445
+          ]
+        ],
+        "threshold": 0.6405452518351596,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      },
+      {
+        "split": "unit",
+        "model": "spectrogram",
+        "scores": [
+          0.6559032871750176,
+          0.5800720968364197,
+          0.09027777777777778,
+          0.296875
+        ],
+        "ci": [
+          [
+            0.5133024903869607,
+            0.7886787899986215
+          ],
+          [
+            0.4075054404176312,
+            0.7290383421344522
+          ],
+          [
+            0.0,
+            0.19105902777777778
+          ],
+          [
+            0.17708333333333334,
+            0.4098524305555556
+          ]
+        ],
+        "threshold": 0.9867388966675419,
+        "test_positive": 576,
+        "train_positive": 1152,
+        "validation_positive": 576,
+        "parents_train_test_overlap": 0,
+        "units_train_test_overlap": 0,
+        "units_test": 12,
+        "parents_test": 48,
+        "validation_false_alarm": 0.09895833333333333
+      }
+    ]
+  }
+}

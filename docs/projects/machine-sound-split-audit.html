@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>The machine-fault model that aced the wrong test | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">05 / LEAKAGE AUDITS &amp; GROUPED EVALUATION</p>
+<h1>The machine-fault model that aced the wrong test</h1>
+<p>A spectrogram model scored 1.000 average precision when short sound windows were split at random. It scored 1.000 again after the simulated fault was removed. That’s the clue: the score could be earned without detecting a fault.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/machine-sound-split-audit">Code, frozen models and reproduction steps ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">What happened when the test actually held recordings out</h2>
+<table style="width:100%;border-collapse:collapse;text-align:left"><caption style="text-align:left;margin-bottom:.5rem">Average precision · 50% positives in each test</caption><thead><tr><th scope="col">Test split</th><th scope="col">Scalar model</th><th scope="col">Spectrogram</th></tr></thead><tbody><tr><th scope="row">Random windows</th><td>0.585</td><td>1.000</td></tr><tr><th scope="row">Unseen recordings</th><td>0.503</td><td>0.464</td></tr><tr><th scope="row">Unseen virtual units</th><td>0.542</td><td>0.418</td></tr></tbody></table>
+<p>The held-out-recording test keeps every source recording in one partition. Its score is close to the 0.50 reference. The unseen-unit test also weakens the simulated fault and raises the noise, so that result alone can’t isolate the effect of the split. With the same acoustic regime restored, unseen-unit average precision was still only 0.443. A separate seed yielded 0.656 on unseen units, so the exact score is sensitive to the simulation.</p>
+<figure style="margin:1.5rem 0"><img src="./audio-split-ap.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Average precision by split, with random-window spectrogram score 1.000 and lower strictly grouped results."><figcaption>Same model configurations, different definitions of an unseen example.</figcaption></figure></section>
+<section aria-labelledby="method-title"><h2 id="method-title">The clean split starts before windowing</h2>
+<p>The experiment simulated 192 six-second recordings from 48 virtual machines. Half the recordings contained a deliberately subtle fault. Noise-remix twins never cross a split, even in the random-window comparison, but different nearby windows from the same recording still share a tonal fingerprint. Model settings, split sizes and class balance were fixed, with validation normals used to set alert thresholds.</p>
+<p>The no-fault control kept source identities, noise, and labels the same while dropping the fault injection. The perfect window score surviving that change rules out fault detection as a necessary explanation for that score.</p>
+<figure style="margin:1.5rem 0"><img src="./audio-controls.svg" style="width:100%;height:auto;border-radius:.5rem" alt="No-fault and matched-regime controls show how the apparent score changes, and chart shows validation thresholds do not transfer uniformly."><figcaption>Negative and matched-regime controls distinguish leakage from the shifted test setting.</figcaption></figure></section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">What I’d check with real equipment</h2><p>I’d identify each physical unit and every parent recording before segmenting the audio, then evaluate on the unit or site we expect to be new at deployment. This used simulated audio, not real equipment recordings. The rate of flagged windows isn’t a rate of alarms per hour.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

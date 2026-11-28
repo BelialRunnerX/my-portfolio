@@ -18,5 +18,10 @@
     "slug": "mineral-spectra",
     "title": "Which wavelengths matter for mineral ID?",
     "summary": "Train-only wavelength selection beat the tested contiguous masks, but scattered random bands often matched it."
+  },
+  {
+    "slug": "machine-sound-split-audit",
+    "title": "The machine-fault model that aced the wrong test",
+    "summary": "A fault-audio classifier still had a perfect score after the fault was removed. Grouped tests exposed why."
   }
 ]
