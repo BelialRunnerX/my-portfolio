@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>When radio-pulse thresholds stop working | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main">
+<p class="label">03 / DOMAIN SHIFT &amp; THRESHOLD TRANSFER</p>
+<h1>When radio-pulse thresholds stop working</h1>
+<p>A detector can meet its false-alarm budget on validation and miss it on the next observing session. This controlled simulation asks how far the threshold drifts, and whether a CNN holds up better than a detector designed around the pulse’s physics.</p>
+<p><a href="https://github.com/BelialRunnerX/radio-pulse-shift-benchmark">Code, frozen model and reproduction steps ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">A 10% false-alarm budget became 20–22%</h2>
+<p>Thresholds were locked at 10% false positives on validation. Across new sessions with similar conditions, the CNN was at 8.7% and the filter at 11.6%. After changing the simulated conditions, both were over 20%.</p>
+<table style="width:100%;border-collapse:collapse;text-align:left"><caption style="text-align:left;margin-bottom:.5rem">Shifted holdout · 16 unseen sessions · 1,152 windows</caption><thead><tr><th scope="col">Method</th><th scope="col">False positive</th><th scope="col">Recall</th><th scope="col">AUROC</th></tr></thead><tbody><tr><th scope="row">Small CNN</th><td>20.6%</td><td>28.4%</td><td>0.562</td></tr><tr><th scope="row">Matched filter</th><td>22.4%</td><td>27.1%</td><td>0.615</td></tr></tbody></table>
+<p>The filter ranked windows better in this benchmark. But the interval for CNN-minus-filter recall was −6.3 to +8.1 percentage points after bootstrapping whole sessions. Neither was a reliable drop-in detector at its old threshold.</p>
+<figure style="margin:1.5rem 0"><img src="./radio-threshold-results.png" style="width:100%;height:auto;border-radius:.5rem" alt="Matched and shifted holdout ROC curves and uncertainty in the recall difference. Both locked false-positive rates exceed 20 percent after shift."><figcaption>Locked operating points and paired uncertainty. More detections after the shift came with more false alerts.</figcaption></figure></section>
+<section aria-labelledby="method-title"><h2 id="method-title">How the holdout was built</h2>
+<p>Each simulated session shares a noise floor, bandpass and interference mix. The generator produces windows both with and without a dispersed pulse. A matched filter searches candidate arrival times and delays; a 1,057-parameter CNN sees the same normalized windows. Neither method receives the injected pulse timing or the session label.</p>
+<p>Train, validation, same-domain test and shifted test used completely separate groups of 34, 10, 16 and 16 sessions. The changed test mixed heavier-tailed noise, different interference and narrower pulse envelopes. That measures the combined shift; it doesn’t isolate one cause.</p>
+<figure style="margin:1.5rem 0"><img src="./radio-spectrograms.png" style="width:100%;height:auto;border-radius:.5rem" alt="Six simulated time-frequency examples show dispersed pulses, interference, and overlapping patterns."><figcaption>Example windows from the synthetic holdout. Some interference patterns resemble the signal.</figcaption></figure></section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">What I’d carry into a real deployment</h2><p>A random split of individual windows could hide how much the alert rate moves between sessions. I’d test a threshold on newly labeled sessions before trusting it, then validate any recalibration on another untouched group.</p><p>No telescope recordings were used. Synthetic interference, elevated signal prevalence and a small number of sessions limit what the numbers say about real instruments or false alarms per hour.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

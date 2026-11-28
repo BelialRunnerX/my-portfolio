@@ -8,5 +8,10 @@
     "slug": "kepler-transit-benchmark",
     "title": "Finding faint transits in Kepler light curves",
     "summary": "A blind box search and a 1D CNN faced the same synthetic transit injections on real Kepler noise. The CNN did not show a reliable advantage."
+  },
+  {
+    "slug": "radio-pulse-shift",
+    "title": "When radio-pulse thresholds stop working",
+    "summary": "A matched filter and a small CNN both exceeded their false-alarm budget when simulated observing conditions changed."
   }
 ]
