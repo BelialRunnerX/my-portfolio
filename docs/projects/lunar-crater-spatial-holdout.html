@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>Can a CNN beat a ring template on unseen terrain? | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">09 / COMPUTER VISION &amp; SPATIAL VALIDATION</p>
+<h1>Can a CNN beat a ring template on unseen terrain?</h1>
+<p>The CNN looked better on validation, but that lead disappeared on new terrain. This benchmark uses <strong>entirely simulated lunar-like terrain</strong> to compare two ways of deciding whether a candidate patch contains a crater. It does not locate craters in a scene or measure accuracy on the Moon.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/lunar-crater-spatial-holdout">Runnable code, fitted model and technical write-up ↗</a></p>
+<section aria-labelledby="split-title"><h2 id="split-title">Hold out the terrain, not just the patches</h2>
+<p>The simulator rendered full elevation and albedo canvases under a single light direction per region. It added crater bowls with rims, along with lookalikes such as rimless pits, ridges and albedo rings. The same renderer processed both classes. Each canvas yielded 64 nonoverlapping patches, and all patches from it stayed together. The CNN trained on 32 canvases; 10 different ones set the decision cutoffs for both models.</p>
+<p>The baseline compared directional ring templates at three radii and seven lighting axes. The CNN learned 16 filters with a small classification head. Both saw the same grayscale patches, without lighting, terrain or size metadata.</p></section>
+<section aria-labelledby="result-title"><h2 id="result-title">The validation lead didn’t generalize</h2>
+<p>On 16 unseen canvases, the ring scored <strong>69.8% balanced accuracy</strong> and the CNN scored <strong>68.9%</strong>. On 12 different canvases with lower lighting, more blur and noise, and weaker, distorted rims, the scores were <strong>67.8%</strong> and <strong>64.8%</strong>. Balanced accuracy gives equal weight to finding craters and rejecting non-craters.</p>
+<p>The paired 95% intervals for CNN minus ring were −5.0 to +2.9 percentage points on test and −7.7 to +1.7 under shift. The intervals resample entire regions and do not account for training variability. Neither establishes superiority or equivalence. The ring is the simpler starting point for this benchmark.</p>
+<figure style="margin:1.5rem 0"><img src="./lunar-spatial-holdout.png" style="width:100%;height:auto;border-radius:.5rem" alt="Balanced accuracy and uncertainty for the template and CNN on the spatial test and compound-shift sets, including paired differences by region."><figcaption>Thresholds were locked before the test and stress-test runs.</figcaption></figure></section>
+<section aria-labelledby="slices-title"><h2 id="slices-title">Similar averages hid different mistakes</h2>
+<p>On the spatial test, the CNN found <strong>97 of 173 small craters</strong> versus <strong>76</strong> for the ring. The ring found <strong>147 of 156 large craters</strong> versus <strong>123</strong> for the CNN. Rough terrain hurt both. Low sun helped both find positives but also created more false positives. These are descriptive slices, not separate significance tests.</p>
+<figure style="margin:1.5rem 0"><img src="./lunar-failure-slices.png" style="width:100%;height:auto;border-radius:.5rem" alt="Error slices compare model recall by crater size, terrain roughness and lighting and false positives by lookalike type."><figcaption>Rimless pits fooled the template more often; rim-only ridges fooled the CNN more often.</figcaption></figure>
+<p>The next test would pair real lunar imagery with an independently labeled crater catalog, buffer the geographic splits, and measure missed proposals and false alarms per mapped area. This experiment used pre-centered candidates and changed several shift factors together, so it cannot explain which factor caused the decline.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

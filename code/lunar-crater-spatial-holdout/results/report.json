@@ -1,0 +1,1341 @@
+{
+  "config": {
+    "seed": 27409,
+    "fit_seed": 99137,
+    "bootstrap_seed": 99256,
+    "canvas_px": 256,
+    "patch_px": 32,
+    "epochs": 24,
+    "parameter_count": 2529,
+    "groups": {
+      "train": 32,
+      "validation": 10,
+      "test": 16,
+      "shift": 12
+    }
+  },
+  "thresholds": {
+    "ring": 0.2702017456293106,
+    "cnn": 0.47557629734277723
+  },
+  "training_bce": [
+    0.6852113960574115,
+    0.6627957263269764,
+    0.6557230644730225,
+    0.6398741822650891,
+    0.6279664057148011,
+    0.6135921639679509,
+    0.6132823331440704,
+    0.6056810834703015,
+    0.5884423351620853,
+    0.579415863745453,
+    0.5721480137817139,
+    0.5796095385279614,
+    0.5683778516950042,
+    0.5735688300173933,
+    0.56498312127394,
+    0.55210320066044,
+    0.5492249380329213,
+    0.5394174316329554,
+    0.534150211707356,
+    0.5377626856998177,
+    0.526347678365596,
+    0.5160371205834053,
+    0.5135646593184902,
+    0.507214163012577
+  ],
+  "splits": {
+    "train": {
+      "parents": 32,
+      "candidates": 2048,
+      "balanced_accuracy": {
+        "ring": 0.6884765625,
+        "cnn": 0.75927734375
+      },
+      "region_metrics": [
+        {
+          "region": "train-00",
+          "ring": 0.734375,
+          "cnn": 0.765625
+        },
+        {
+          "region": "train-01",
+          "ring": 0.796875,
+          "cnn": 0.875
+        },
+        {
+          "region": "train-02",
+          "ring": 0.640625,
+          "cnn": 0.6875
+        },
+        {
+          "region": "train-03",
+          "ring": 0.734375,
+          "cnn": 0.71875
+        },
+        {
+          "region": "train-04",
+          "ring": 0.828125,
+          "cnn": 0.8125
+        },
+        {
+          "region": "train-05",
+          "ring": 0.671875,
+          "cnn": 0.8125
+        },
+        {
+          "region": "train-06",
+          "ring": 0.734375,
+          "cnn": 0.78125
+        },
+        {
+          "region": "train-07",
+          "ring": 0.671875,
+          "cnn": 0.671875
+        },
+        {
+          "region": "train-08",
+          "ring": 0.828125,
+          "cnn": 0.796875
+        },
+        {
+          "region": "train-09",
+          "ring": 0.734375,
+          "cnn": 0.796875
+        },
+        {
+          "region": "train-10",
+          "ring": 0.640625,
+          "cnn": 0.828125
+        },
+        {
+          "region": "train-11",
+          "ring": 0.625,
+          "cnn": 0.5625
+        },
+        {
+          "region": "train-12",
+          "ring": 0.796875,
+          "cnn": 0.8125
+        },
+        {
+          "region": "train-13",
+          "ring": 0.609375,
+          "cnn": 0.828125
+        },
+        {
+          "region": "train-14",
+          "ring": 0.546875,
+          "cnn": 0.65625
+        },
+        {
+          "region": "train-15",
+          "ring": 0.640625,
+          "cnn": 0.734375
+        },
+        {
+          "region": "train-16",
+          "ring": 0.75,
+          "cnn": 0.84375
+        },
+        {
+          "region": "train-17",
+          "ring": 0.640625,
+          "cnn": 0.796875
+        },
+        {
+          "region": "train-18",
+          "ring": 0.8125,
+          "cnn": 0.875
+        },
+        {
+          "region": "train-19",
+          "ring": 0.546875,
+          "cnn": 0.671875
+        },
+        {
+          "region": "train-20",
+          "ring": 0.703125,
+          "cnn": 0.8125
+        },
+        {
+          "region": "train-21",
+          "ring": 0.703125,
+          "cnn": 0.765625
+        },
+        {
+          "region": "train-22",
+          "ring": 0.59375,
+          "cnn": 0.625
+        },
+        {
+          "region": "train-23",
+          "ring": 0.546875,
+          "cnn": 0.734375
+        },
+        {
+          "region": "train-24",
+          "ring": 0.765625,
+          "cnn": 0.8125
+        },
+        {
+          "region": "train-25",
+          "ring": 0.75,
+          "cnn": 0.75
+        },
+        {
+          "region": "train-26",
+          "ring": 0.703125,
+          "cnn": 0.828125
+        },
+        {
+          "region": "train-27",
+          "ring": 0.484375,
+          "cnn": 0.671875
+        },
+        {
+          "region": "train-28",
+          "ring": 0.78125,
+          "cnn": 0.78125
+        },
+        {
+          "region": "train-29",
+          "ring": 0.734375,
+          "cnn": 0.78125
+        },
+        {
+          "region": "train-30",
+          "ring": 0.703125,
+          "cnn": 0.75
+        },
+        {
+          "region": "train-31",
+          "ring": 0.578125,
+          "cnn": 0.65625
+        }
+      ],
+      "slices": [
+        {
+          "slice": "terrain=smooth",
+          "parents": 16,
+          "positive": 512,
+          "negative": 512,
+          "ring": {
+            "tp": 390,
+            "fn": 122,
+            "tn": 350,
+            "fp": 162
+          },
+          "cnn": {
+            "tp": 443,
+            "fn": 69,
+            "tn": 355,
+            "fp": 157
+          }
+        },
+        {
+          "slice": "terrain=rough",
+          "parents": 16,
+          "positive": 512,
+          "negative": 512,
+          "ring": {
+            "tp": 323,
+            "fn": 189,
+            "tn": 347,
+            "fp": 165
+          },
+          "cnn": {
+            "tp": 373,
+            "fn": 139,
+            "tn": 384,
+            "fp": 128
+          }
+        },
+        {
+          "slice": "sun_band=low",
+          "parents": 16,
+          "positive": 512,
+          "negative": 512,
+          "ring": {
+            "tp": 411,
+            "fn": 101,
+            "tn": 346,
+            "fp": 166
+          },
+          "cnn": {
+            "tp": 467,
+            "fn": 45,
+            "tn": 355,
+            "fp": 157
+          }
+        },
+        {
+          "slice": "sun_band=high",
+          "parents": 16,
+          "positive": 512,
+          "negative": 512,
+          "ring": {
+            "tp": 302,
+            "fn": 210,
+            "tn": 351,
+            "fp": 161
+          },
+          "cnn": {
+            "tp": 349,
+            "fn": 163,
+            "tn": 384,
+            "fp": 128
+          }
+        },
+        {
+          "slice": "size=small",
+          "parents": 32,
+          "positive": 354,
+          "negative": 0,
+          "ring": {
+            "tp": 139,
+            "fn": 215,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 236,
+            "fn": 118,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=medium",
+          "parents": 32,
+          "positive": 338,
+          "negative": 0,
+          "ring": {
+            "tp": 262,
+            "fn": 76,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 277,
+            "fn": 61,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=large",
+          "parents": 32,
+          "positive": 332,
+          "negative": 0,
+          "ring": {
+            "tp": 312,
+            "fn": 20,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 303,
+            "fn": 29,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "kind=plain",
+          "parents": 32,
+          "positive": 0,
+          "negative": 226,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 193,
+            "fp": 33
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 208,
+            "fp": 18
+          }
+        },
+        {
+          "slice": "kind=pit",
+          "parents": 32,
+          "positive": 0,
+          "negative": 192,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 62,
+            "fp": 130
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 92,
+            "fp": 100
+          }
+        },
+        {
+          "slice": "kind=ridge",
+          "parents": 32,
+          "positive": 0,
+          "negative": 214,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 137,
+            "fp": 77
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 96,
+            "fp": 118
+          }
+        },
+        {
+          "slice": "kind=albedo-ring",
+          "parents": 32,
+          "positive": 0,
+          "negative": 206,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 169,
+            "fp": 37
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 187,
+            "fp": 19
+          }
+        },
+        {
+          "slice": "kind=scar",
+          "parents": 32,
+          "positive": 0,
+          "negative": 186,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 136,
+            "fp": 50
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 156,
+            "fp": 30
+          }
+        }
+      ]
+    },
+    "validation": {
+      "parents": 10,
+      "candidates": 640,
+      "balanced_accuracy": {
+        "ring": 0.709375,
+        "cnn": 0.73125
+      },
+      "region_metrics": [
+        {
+          "region": "validation-00",
+          "ring": 0.71875,
+          "cnn": 0.71875
+        },
+        {
+          "region": "validation-01",
+          "ring": 0.75,
+          "cnn": 0.765625
+        },
+        {
+          "region": "validation-02",
+          "ring": 0.75,
+          "cnn": 0.75
+        },
+        {
+          "region": "validation-03",
+          "ring": 0.6875,
+          "cnn": 0.578125
+        },
+        {
+          "region": "validation-04",
+          "ring": 0.8125,
+          "cnn": 0.78125
+        },
+        {
+          "region": "validation-05",
+          "ring": 0.59375,
+          "cnn": 0.8125
+        },
+        {
+          "region": "validation-06",
+          "ring": 0.75,
+          "cnn": 0.703125
+        },
+        {
+          "region": "validation-07",
+          "ring": 0.546875,
+          "cnn": 0.71875
+        },
+        {
+          "region": "validation-08",
+          "ring": 0.765625,
+          "cnn": 0.75
+        },
+        {
+          "region": "validation-09",
+          "ring": 0.71875,
+          "cnn": 0.734375
+        }
+      ],
+      "slices": [
+        {
+          "slice": "terrain=smooth",
+          "parents": 5,
+          "positive": 160,
+          "negative": 160,
+          "ring": {
+            "tp": 135,
+            "fn": 25,
+            "tn": 108,
+            "fp": 52
+          },
+          "cnn": {
+            "tp": 136,
+            "fn": 24,
+            "tn": 101,
+            "fp": 59
+          }
+        },
+        {
+          "slice": "terrain=rough",
+          "parents": 5,
+          "positive": 160,
+          "negative": 160,
+          "ring": {
+            "tp": 108,
+            "fn": 52,
+            "tn": 103,
+            "fp": 57
+          },
+          "cnn": {
+            "tp": 109,
+            "fn": 51,
+            "tn": 122,
+            "fp": 38
+          }
+        },
+        {
+          "slice": "sun_band=low",
+          "parents": 6,
+          "positive": 192,
+          "negative": 192,
+          "ring": {
+            "tp": 160,
+            "fn": 32,
+            "tn": 119,
+            "fp": 73
+          },
+          "cnn": {
+            "tp": 166,
+            "fn": 26,
+            "tn": 126,
+            "fp": 66
+          }
+        },
+        {
+          "slice": "sun_band=high",
+          "parents": 4,
+          "positive": 128,
+          "negative": 128,
+          "ring": {
+            "tp": 83,
+            "fn": 45,
+            "tn": 92,
+            "fp": 36
+          },
+          "cnn": {
+            "tp": 79,
+            "fn": 49,
+            "tn": 97,
+            "fp": 31
+          }
+        },
+        {
+          "slice": "size=small",
+          "parents": 10,
+          "positive": 116,
+          "negative": 0,
+          "ring": {
+            "tp": 65,
+            "fn": 51,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 81,
+            "fn": 35,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=medium",
+          "parents": 10,
+          "positive": 100,
+          "negative": 0,
+          "ring": {
+            "tp": 82,
+            "fn": 18,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 77,
+            "fn": 23,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=large",
+          "parents": 10,
+          "positive": 104,
+          "negative": 0,
+          "ring": {
+            "tp": 96,
+            "fn": 8,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 87,
+            "fn": 17,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "kind=plain",
+          "parents": 10,
+          "positive": 0,
+          "negative": 52,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 40,
+            "fp": 12
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 47,
+            "fp": 5
+          }
+        },
+        {
+          "slice": "kind=pit",
+          "parents": 10,
+          "positive": 0,
+          "negative": 62,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 22,
+            "fp": 40
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 36,
+            "fp": 26
+          }
+        },
+        {
+          "slice": "kind=ridge",
+          "parents": 10,
+          "positive": 0,
+          "negative": 71,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 43,
+            "fp": 28
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 33,
+            "fp": 38
+          }
+        },
+        {
+          "slice": "kind=albedo-ring",
+          "parents": 10,
+          "positive": 0,
+          "negative": 65,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 52,
+            "fp": 13
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 56,
+            "fp": 9
+          }
+        },
+        {
+          "slice": "kind=scar",
+          "parents": 10,
+          "positive": 0,
+          "negative": 70,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 54,
+            "fp": 16
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 51,
+            "fp": 19
+          }
+        }
+      ]
+    },
+    "test": {
+      "parents": 16,
+      "candidates": 1024,
+      "balanced_accuracy": {
+        "ring": 0.6982421875,
+        "cnn": 0.689453125
+      },
+      "region_metrics": [
+        {
+          "region": "test-00",
+          "ring": 0.734375,
+          "cnn": 0.8125
+        },
+        {
+          "region": "test-01",
+          "ring": 0.65625,
+          "cnn": 0.6875
+        },
+        {
+          "region": "test-02",
+          "ring": 0.75,
+          "cnn": 0.75
+        },
+        {
+          "region": "test-03",
+          "ring": 0.671875,
+          "cnn": 0.671875
+        },
+        {
+          "region": "test-04",
+          "ring": 0.75,
+          "cnn": 0.828125
+        },
+        {
+          "region": "test-05",
+          "ring": 0.6875,
+          "cnn": 0.59375
+        },
+        {
+          "region": "test-06",
+          "ring": 0.703125,
+          "cnn": 0.515625
+        },
+        {
+          "region": "test-07",
+          "ring": 0.609375,
+          "cnn": 0.640625
+        },
+        {
+          "region": "test-08",
+          "ring": 0.78125,
+          "cnn": 0.734375
+        },
+        {
+          "region": "test-09",
+          "ring": 0.671875,
+          "cnn": 0.703125
+        },
+        {
+          "region": "test-10",
+          "ring": 0.84375,
+          "cnn": 0.796875
+        },
+        {
+          "region": "test-11",
+          "ring": 0.75,
+          "cnn": 0.59375
+        },
+        {
+          "region": "test-12",
+          "ring": 0.765625,
+          "cnn": 0.75
+        },
+        {
+          "region": "test-13",
+          "ring": 0.640625,
+          "cnn": 0.703125
+        },
+        {
+          "region": "test-14",
+          "ring": 0.625,
+          "cnn": 0.609375
+        },
+        {
+          "region": "test-15",
+          "ring": 0.53125,
+          "cnn": 0.640625
+        }
+      ],
+      "percentile_95_region_bootstrap": {
+        "ring": [
+          0.6611328125,
+          0.734375
+        ],
+        "cnn": [
+          0.646484375,
+          0.73046875
+        ],
+        "cnn_minus_ring": [
+          -0.0498046875,
+          0.029296875
+        ]
+      },
+      "cnn_minus_ring": -0.0087890625,
+      "slices": [
+        {
+          "slice": "terrain=smooth",
+          "parents": 8,
+          "positive": 256,
+          "negative": 256,
+          "ring": {
+            "tp": 208,
+            "fn": 48,
+            "tn": 173,
+            "fp": 83
+          },
+          "cnn": {
+            "tp": 212,
+            "fn": 44,
+            "tn": 159,
+            "fp": 97
+          }
+        },
+        {
+          "slice": "terrain=rough",
+          "parents": 8,
+          "positive": 256,
+          "negative": 256,
+          "ring": {
+            "tp": 148,
+            "fn": 108,
+            "tn": 186,
+            "fp": 70
+          },
+          "cnn": {
+            "tp": 140,
+            "fn": 116,
+            "tn": 195,
+            "fp": 61
+          }
+        },
+        {
+          "slice": "sun_band=low",
+          "parents": 8,
+          "positive": 256,
+          "negative": 256,
+          "ring": {
+            "tp": 203,
+            "fn": 53,
+            "tn": 161,
+            "fp": 95
+          },
+          "cnn": {
+            "tp": 201,
+            "fn": 55,
+            "tn": 171,
+            "fp": 85
+          }
+        },
+        {
+          "slice": "sun_band=high",
+          "parents": 8,
+          "positive": 256,
+          "negative": 256,
+          "ring": {
+            "tp": 153,
+            "fn": 103,
+            "tn": 198,
+            "fp": 58
+          },
+          "cnn": {
+            "tp": 151,
+            "fn": 105,
+            "tn": 183,
+            "fp": 73
+          }
+        },
+        {
+          "slice": "size=small",
+          "parents": 16,
+          "positive": 173,
+          "negative": 0,
+          "ring": {
+            "tp": 76,
+            "fn": 97,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 97,
+            "fn": 76,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=medium",
+          "parents": 16,
+          "positive": 183,
+          "negative": 0,
+          "ring": {
+            "tp": 133,
+            "fn": 50,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 132,
+            "fn": 51,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=large",
+          "parents": 16,
+          "positive": 156,
+          "negative": 0,
+          "ring": {
+            "tp": 147,
+            "fn": 9,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 123,
+            "fn": 33,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "kind=plain",
+          "parents": 16,
+          "positive": 0,
+          "negative": 108,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 92,
+            "fp": 16
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 93,
+            "fp": 15
+          }
+        },
+        {
+          "slice": "kind=pit",
+          "parents": 16,
+          "positive": 0,
+          "negative": 110,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 40,
+            "fp": 70
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 55,
+            "fp": 55
+          }
+        },
+        {
+          "slice": "kind=ridge",
+          "parents": 16,
+          "positive": 0,
+          "negative": 97,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 69,
+            "fp": 28
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 48,
+            "fp": 49
+          }
+        },
+        {
+          "slice": "kind=albedo-ring",
+          "parents": 16,
+          "positive": 0,
+          "negative": 110,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 93,
+            "fp": 17
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 82,
+            "fp": 28
+          }
+        },
+        {
+          "slice": "kind=scar",
+          "parents": 16,
+          "positive": 0,
+          "negative": 87,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 65,
+            "fp": 22
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 76,
+            "fp": 11
+          }
+        }
+      ]
+    },
+    "shift": {
+      "parents": 12,
+      "candidates": 768,
+      "balanced_accuracy": {
+        "ring": 0.6783854166666666,
+        "cnn": 0.6484375
+      },
+      "region_metrics": [
+        {
+          "region": "shift-00",
+          "ring": 0.71875,
+          "cnn": 0.609375
+        },
+        {
+          "region": "shift-01",
+          "ring": 0.671875,
+          "cnn": 0.515625
+        },
+        {
+          "region": "shift-02",
+          "ring": 0.71875,
+          "cnn": 0.71875
+        },
+        {
+          "region": "shift-03",
+          "ring": 0.640625,
+          "cnn": 0.515625
+        },
+        {
+          "region": "shift-04",
+          "ring": 0.828125,
+          "cnn": 0.75
+        },
+        {
+          "region": "shift-05",
+          "ring": 0.65625,
+          "cnn": 0.734375
+        },
+        {
+          "region": "shift-06",
+          "ring": 0.6875,
+          "cnn": 0.65625
+        },
+        {
+          "region": "shift-07",
+          "ring": 0.625,
+          "cnn": 0.515625
+        },
+        {
+          "region": "shift-08",
+          "ring": 0.640625,
+          "cnn": 0.71875
+        },
+        {
+          "region": "shift-09",
+          "ring": 0.640625,
+          "cnn": 0.703125
+        },
+        {
+          "region": "shift-10",
+          "ring": 0.703125,
+          "cnn": 0.765625
+        },
+        {
+          "region": "shift-11",
+          "ring": 0.609375,
+          "cnn": 0.578125
+        }
+      ],
+      "percentile_95_region_bootstrap": {
+        "ring": [
+          0.6497395833333334,
+          0.7135416666666666
+        ],
+        "cnn": [
+          0.5950520833333334,
+          0.7005208333333334
+        ],
+        "cnn_minus_ring": [
+          -0.07682291666666663,
+          0.01692708333333337
+        ]
+      },
+      "cnn_minus_ring": -0.029947916666666668,
+      "slices": [
+        {
+          "slice": "terrain=smooth",
+          "parents": 6,
+          "positive": 192,
+          "negative": 192,
+          "ring": {
+            "tp": 145,
+            "fn": 47,
+            "tn": 130,
+            "fp": 62
+          },
+          "cnn": {
+            "tp": 139,
+            "fn": 53,
+            "tn": 131,
+            "fp": 61
+          }
+        },
+        {
+          "slice": "terrain=rough",
+          "parents": 6,
+          "positive": 192,
+          "negative": 192,
+          "ring": {
+            "tp": 113,
+            "fn": 79,
+            "tn": 133,
+            "fp": 59
+          },
+          "cnn": {
+            "tp": 98,
+            "fn": 94,
+            "tn": 130,
+            "fp": 62
+          }
+        },
+        {
+          "slice": "sun_band=low",
+          "parents": 6,
+          "positive": 192,
+          "negative": 192,
+          "ring": {
+            "tp": 139,
+            "fn": 53,
+            "tn": 127,
+            "fp": 65
+          },
+          "cnn": {
+            "tp": 126,
+            "fn": 66,
+            "tn": 132,
+            "fp": 60
+          }
+        },
+        {
+          "slice": "sun_band=high",
+          "parents": 6,
+          "positive": 192,
+          "negative": 192,
+          "ring": {
+            "tp": 119,
+            "fn": 73,
+            "tn": 136,
+            "fp": 56
+          },
+          "cnn": {
+            "tp": 111,
+            "fn": 81,
+            "tn": 129,
+            "fp": 63
+          }
+        },
+        {
+          "slice": "size=small",
+          "parents": 12,
+          "positive": 142,
+          "negative": 0,
+          "ring": {
+            "tp": 57,
+            "fn": 85,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 71,
+            "fn": 71,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=medium",
+          "parents": 12,
+          "positive": 115,
+          "negative": 0,
+          "ring": {
+            "tp": 82,
+            "fn": 33,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 73,
+            "fn": 42,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "size=large",
+          "parents": 12,
+          "positive": 127,
+          "negative": 0,
+          "ring": {
+            "tp": 119,
+            "fn": 8,
+            "tn": 0,
+            "fp": 0
+          },
+          "cnn": {
+            "tp": 93,
+            "fn": 34,
+            "tn": 0,
+            "fp": 0
+          }
+        },
+        {
+          "slice": "kind=plain",
+          "parents": 12,
+          "positive": 0,
+          "negative": 75,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 60,
+            "fp": 15
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 66,
+            "fp": 9
+          }
+        },
+        {
+          "slice": "kind=pit",
+          "parents": 12,
+          "positive": 0,
+          "negative": 72,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 26,
+            "fp": 46
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 29,
+            "fp": 43
+          }
+        },
+        {
+          "slice": "kind=ridge",
+          "parents": 12,
+          "positive": 0,
+          "negative": 78,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 47,
+            "fp": 31
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 33,
+            "fp": 45
+          }
+        },
+        {
+          "slice": "kind=albedo-ring",
+          "parents": 12,
+          "positive": 0,
+          "negative": 78,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 68,
+            "fp": 10
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 72,
+            "fp": 6
+          }
+        },
+        {
+          "slice": "kind=scar",
+          "parents": 12,
+          "positive": 0,
+          "negative": 81,
+          "ring": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 62,
+            "fp": 19
+          },
+          "cnn": {
+            "tp": 0,
+            "fn": 0,
+            "tn": 61,
+            "fp": 20
+          }
+        }
+      ]
+    }
+  }
+}

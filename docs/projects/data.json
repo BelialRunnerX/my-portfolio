@@ -38,5 +38,10 @@
     "slug": "sensor-interaction-xor",
     "title": "Finding a rule that neither sensor reveals alone",
     "summary": "A noisy sensor benchmark tests when a hidden interaction survives multiple-testing correction and holds up on new sessions."
+  },
+  {
+    "slug": "lunar-crater-spatial-holdout",
+    "title": "Can a CNN beat a ring template on unseen terrain?",
+    "summary": "A spatial holdout tests how a CNN and a simple template handle simulated craters on new terrain and under different lighting."
   }
 ]
