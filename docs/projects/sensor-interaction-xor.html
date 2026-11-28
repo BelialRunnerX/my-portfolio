@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>Finding a rule that neither sensor reveals alone | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">08 / STATISTICAL DISCOVERY &amp; INTERACTION EFFECTS</p>
+<h1>Finding a rule that neither sensor reveals alone</h1>
+<p>A sensor can tell you nothing about an outcome on its own and still be essential when paired with another sensor. This synthetic benchmark tests whether an interaction search can find the right pair without mistaking the strongest of 120 guesses for a discovery.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/sensor-interaction-xor">Runnable code, model weights and full results ↗</a></p>
+<section aria-labelledby="marginal-title"><h2 id="marginal-title">Why neither sensor gives the game away</h2>
+<p>The label is the XOR of two independent, fair signs: it is positive when the signs differ. Neither sign alone reduces uncertainty about the label. The two noiseless signs together determine it. Once session offsets and measurement noise blur the signs, the question is not whether the rule exists in the simulator. It is whether the data are good enough to detect it.</p>
+<figure style="margin:1.5rem 0"><img src="./xor-dependence.png" style="width:100%;height:auto;border-radius:.5rem" alt="Marginal Pearson correlations and mutual information show little signal, while the planted sensor pair separates from the other pairs."><figcaption>In one moderate-noise run, the pair measured 0.091 bits of discovery-set mutual information after thresholding. Either sensor alone measured less than 0.001 bits. These are discrete estimates, not continuous sensor entropy.</figcaption></figure></section>
+<section aria-labelledby="recovery-title"><h2 id="recovery-title">More sessions helped. They didn’t fix everything.</h2>
+<p>At moderate noise, the search found and confirmed the exact planted pair in <strong>3 of 24</strong> trials with 64 discovery rows, <strong>23 of 24</strong> at 256 rows, and <strong>24 of 24</strong> at 1,024. At high noise, it confirmed only <strong>1 of 24</strong> at 1,024. Each trial had a separate 512-row holdout, so adding discovery sessions did not make the confirmation set bigger.</p>
+<p>In one moderate-noise showcase on unseen sessions, a four-cell lookup using the chosen pair scored <strong>0.672 AUROC</strong> (95% session bootstrap: 0.633–0.714). Extra Trees scored 0.597, logistic regression 0.466, and a constant 0.500. The lookup fits the way the simulator was built; this is not a general ranking of the models.</p>
+<figure style="margin:1.5rem 0"><img src="./xor-recovery.png" style="width:100%;height:auto;border-radius:.5rem" alt="Recovery by noise level and sample size, with held-out AUROC and session-bootstrap intervals for four models."><figcaption>The recovery grid summarizes 24 replications per condition. The prediction intervals resample whole sessions from one holdout and do not test the difference between models.</figcaption></figure></section>
+<section aria-labelledby="null-title"><h2 id="null-title">What happened when no pair was real</h2>
+<p>Among 48 global-null trials, an uncorrected test flagged the search winner 44 times. Comparing each winner to the strongest score from each label shuffle reduced that to five. Testing only the chosen pair on new sessions reduced it to zero. Zero of 48 still allows a false-confirmation rate of about 7.4% at the upper end of the Wilson 95% interval.</p>
+<p>Labels were shuffled within simulated sessions. That preserved session-level label counts and was valid under the simulated null; it would not automatically be valid for a real sensor feed with time dependence. The practical lesson: pick the pair on one set of sessions, then make it earn the claim on another.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

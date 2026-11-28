@@ -33,5 +33,10 @@
     "slug": "faint-signal-compression",
     "title": "What JPEG takes from a faint signal",
     "summary": "JPEG impaired detection of faint rings, and shuffling preserved histogram entropy while making faint rings much harder for the detector to find."
+  },
+  {
+    "slug": "sensor-interaction-xor",
+    "title": "Finding a rule that neither sensor reveals alone",
+    "summary": "A noisy sensor benchmark tests when a hidden interaction survives multiple-testing correction and holds up on new sessions."
   }
 ]
