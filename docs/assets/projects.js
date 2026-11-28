@@ -3,10 +3,11 @@ const empty = document.querySelector('#project-empty');
 if (list && empty) {
   try {
     const base = new URL('../projects/', import.meta.url);
-    const response = await fetch(new URL('data.json', base));
+    const response = await fetch(new URL('data.json', base), {cache:'no-store'});
     if (!response.ok) throw new Error('Project list unavailable');
     const entries = await response.json();
     if (!Array.isArray(entries)) throw new Error('Invalid project list');
+    const cards = document.createDocumentFragment();
     for (const {slug,title,summary} of entries) {
       if (typeof slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ||
           typeof title !== 'string' || !title.trim() || typeof summary !== 'string') continue;
@@ -19,9 +20,10 @@ if (list && empty) {
       description.textContent = summary;
       link.append(name, description);
       li.append(link);
-      list.append(li);
+      cards.append(li);
     }
-    if (list.children.length) {
+    if (cards.childElementCount) {
+      list.replaceChildren(cards);
       list.hidden = false;
       empty.hidden = true;
     }
