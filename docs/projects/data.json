@@ -3,5 +3,10 @@
     "slug": "san-marcos-weather",
     "title": "San Marcos, one day ahead",
     "summary": "An archived NOAA forecasting experiment: kernel regression beat persistence, but guided tree search did not beat random search."
+  },
+  {
+    "slug": "kepler-transit-benchmark",
+    "title": "Finding faint transits in Kepler light curves",
+    "summary": "A blind box search and a 1D CNN faced the same synthetic transit injections on real Kepler noise. The CNN did not show a reliable advantage."
   }
 ]

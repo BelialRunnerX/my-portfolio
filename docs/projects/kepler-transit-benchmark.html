@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>Finding faint transits in Kepler light curves | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">02 / SIGNAL DETECTION &amp; CLASS IMBALANCE</p>
+<h1>Finding faint transits in Kepler light curves</h1>
+<p>Could a small convolutional network find faint transit-like signals that a blind search misses? I wanted a comparison where we could tell the difference between a recovered signal and a false alarm. The test uses real Kepler light curves with known synthetic injections.</p>
+<p><a href="https://github.com/BelialRunnerX/kepler-transit-benchmark">Code, model and reproduction steps ↗</a></p>
+<section aria-labelledby="data-title"><h2 id="data-title">A known signal in real noise</h2>
+<p>The backgrounds come from 125 public Kepler Quarter 1 light curves from the <a href="https://archive.stsci.edu/missions-and-data/kepler">Mikulski Archive for Space Telescopes</a>. Artificial transit shapes give the benchmark known labels without claiming any new planet detections. All variants of a star stay in the same split: 74 training stars, 24 validation stars and 27 held-out stars. The holdout has 162 examples, of which 27 contain an injected transit.</p>
+<p>Both methods get the same blind search. The baseline ranks the strongest box-shaped signal from its period search; the 1D CNN reranks candidates from that same search. Neither model is given the injected period or phase when scoring the holdout.</p></section>
+<section aria-labelledby="result-title"><h2 id="result-title">Where the CNN helped, and where it didn’t</h2>
+<p>On the held-out set, average precision was 0.197 for the box search and 0.204 for the CNN. A 95% bootstrap interval grouped by star put the CNN-minus-box difference at −0.056 to +0.079, so the experiment did not establish a reliable improvement.</p>
+<table style="width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums"><caption style="text-align:left;margin-bottom:.5rem">Held-out variants only</caption><thead><tr><th scope="col">Method</th><th scope="col">Average precision</th><th scope="col">Detected</th><th scope="col">False alarms</th></tr></thead><tbody><tr><th scope="row">Blind box</th><td>0.197</td><td>1 / 27</td><td>5 / 135</td></tr><tr><th scope="row">1D CNN</th><td>0.204</td><td>4 / 27</td><td>9 / 135</td></tr></tbody></table>
+<p>At thresholds fixed on validation data, the CNN recovered three more injections but also raised four more false alarms. Those thresholds do not imply equal realized false-alarm rates on the test set. Only six of the 27 positive examples had a top box-search period within 2% of the injected period. A reranker cannot rescue a candidate the search never presents.</p>
+<figure style="margin:1.5rem 0"><img src="./transit-precision-recall.png" style="width:100%;height:auto;border-radius:.5rem" alt="Held-out precision-recall curves: box average precision 0.197, CNN 0.204, positive prevalence 0.167."><figcaption>Precision–recall separates performance from the large number of no-injection examples.</figcaption></figure>
+<figure style="margin:1.5rem 0"><img src="./transit-recovery.png" style="width:100%;height:auto;border-radius:.5rem" alt="Recall by depth and variability, and an example of a faint injected transit on a Kepler light curve."><figcaption>Recovery by regime and an example injection. No depth-by-variability group had a reliable CNN advantage.</figcaption></figure></section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">What I’d test next</h2>
+<p>I’d first improve or widen the candidate search, then freeze it and compare reranking again on new stars. The result here is narrow: one Kepler quarter, a modest number of held-out stars and synthetic signals. It doesn’t benchmark a production transit survey or establish how either model performs on real planets.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>
