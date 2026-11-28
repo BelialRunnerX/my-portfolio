@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>Which wavelengths matter for mineral ID? | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">04 / FEATURE SELECTION &amp; INTERPRETABILITY</p>
+<h1>Which wavelengths matter for mineral ID?</h1>
+<p>Could a classifier identify minerals with just four short wavelength bands? I wanted to test whether the bands selected by mutual information were genuinely better, or whether spreading a few measurements across the spectrum did most of the work.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/mineral-spectra">Runnable code, bundled spectra and saved model ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">The scattered bands mattered more than the ranking</h2>
+<p>On 17 unseen specimens from five mineral classes, a broad-shape model scored 0.754 macro-F1. A logistic model and a small CNN tied at 1.000 on the full residual spectrum. That is 17 correct predictions each on a small holdout, not proof of perfect classification in new settings.</p>
+<p>When fresh logistic models were trained on just 20 channels, the mutual-information bands scored <strong>0.956</strong>. The median random scattered mask scored <strong>0.946</strong>, and 19 of 40 matched or beat the selected set. The median contiguous span scored <strong>0.719</strong>; none of the 26 spans matched the selected set. The study favors scattering bands rather than measuring one continuous block, not the exact ranking over random scattered selections.</p>
+<figure style="margin:1.5rem 0"><img src="./mineral-masking.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Comparisons of selected, random scattered and contiguous masks, with reduced-model retraining separate from frozen CNN ablation."><figcaption>Equal-width wavelength controls on the same held-out specimens.</figcaption></figure></section>
+<section aria-labelledby="method-title"><h2 id="method-title">The specimen was the split unit</h2>
+<p>The data are 79 laboratory reflectance traces from a pinned lossy reconstruction of <a href="https://www.usgs.gov/data/usgs-spectral-library-version-7-data">USGS Spectral Library Version 7</a>. Duplicate or related measurements were grouped by accession before splitting. The main comparison trained on 30 specimen groups and held out 17 on the same instrument. Mutual information was fitted only on the training groups.</p>
+<p>Reduced-acquisition models were refit after masking raw wavelengths, so dropped channels could not inform preprocessing. A separate frozen-CNN ablation masks after full-spectrum detrending. That measures sensitivity of one model, not what a sensor with fewer channels could learn. The two tests are deliberately kept separate.</p>
+<figure style="margin:1.5rem 0"><img src="./mineral-spectra.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Mineral reflectance traces and the wavelength regions chosen from training data."><figcaption>Selected bands in this training set, not universal spectral markers.</figcaption></figure>
+<figure style="margin:1.5rem 0"><img src="./mineral-confusion.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Held-out confusion comparison for the broad-shape baseline and full residual CNN."><figcaption>Full-model errors by label; the per-mineral test groups are small.</figcaption></figure></section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">What I’d test next</h2><p>I’d keep the simple model as a baseline and check the bands on new minerals and independent lab preparations. A seven-specimen second-instrument stress check was too small and overlapped some primary holdout specimens. Neither test tells us what would happen on field spectra, mineral mixtures or a different sensor.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

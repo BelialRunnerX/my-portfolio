@@ -13,5 +13,10 @@
     "slug": "radio-pulse-shift",
     "title": "When radio-pulse thresholds stop working",
     "summary": "A matched filter and a small CNN both exceeded their false-alarm budget when simulated observing conditions changed."
+  },
+  {
+    "slug": "mineral-spectra",
+    "title": "Which wavelengths matter for mineral ID?",
+    "summary": "Train-only wavelength selection beat the tested contiguous masks, but scattered random bands often matched it."
   }
 ]
