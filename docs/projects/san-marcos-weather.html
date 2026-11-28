@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>San Marcos, one day ahead | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main">
+<p class="label">01 / FORECASTING &amp; MODEL EVALUATION</p>
+<h1>San Marcos, one day ahead</h1>
+<p>Can a kernel model predict tomorrow’s high better than assuming it’ll match today’s? On 1,092 held-out days, it did. A more elaborate search for model settings didn’t improve the result.</p>
+<p><a href="https://github.com/BelialRunnerX/san-marcos-weather-hindcast">Code, fitted models and reproduction steps ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">What the holdout showed</h2>
+<p>The best support vector regression (SVR) model reduced mean absolute error by <strong>0.204°C, or 8.0%</strong>, relative to persistence. A paired, 14-day block bootstrap put the difference at −0.305°C to −0.063°C (95% interval for the average error difference, not a range for tomorrow’s high).</p>
+<table style="width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums"><caption style="text-align:left;margin-bottom:.5rem">2023–2025 · 1,092 identical test dates</caption><thead><tr><th scope="col">Model</th><th scope="col" style="text-align:right">MAE (°C)</th></tr></thead><tbody><tr><th scope="row">Persistence: today’s high</th><td style="text-align:right">2.538</td></tr><tr><th scope="row">Training-only monthly median</th><td style="text-align:right">3.594</td></tr><tr><th scope="row">Kernel SVR, random search</th><td style="text-align:right"><strong>2.334</strong></td></tr><tr><th scope="row">Kernel SVR, Monte Carlo tree search</th><td style="text-align:right">2.391</td></tr><tr><th scope="row">Kernel SVR, learned tree guidance</th><td style="text-align:right">2.391</td></tr></tbody></table>
+<figure style="margin:1.5rem 0"><img src="./weather-summary.png" style="width:100%;height:auto;border-radius:.5rem" alt="Search validation curves and held-out errors. Random-search SVR had the lowest holdout MAE, 2.334°C; both tree-search variants scored 2.391°C."><figcaption>Search performance and held-out error. All methods used the same eligible test dates.</figcaption></figure>
+</section>
+<section aria-labelledby="method-title"><h2 id="method-title">How the comparison worked</h2>
+<p>The underlying observations come from <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USC00417983.dly">NOAA’s San Marcos station, USC00417983</a>. The pipeline keeps missing days on the calendar so dates don’t slide into the wrong forecast horizon. The RBF kernel uses recent highs and lows, temperature range and known calendar information. Scaling and seasonal baselines fit only on the training side of each time split.</p>
+<p>Model settings were compared on rolling validation years 2020–2022; the final fit and tuning were frozen before scoring 2023–2025. Random search, Monte Carlo tree search and tree search with a learned guide each got eight distinct configurations per seed and three chronological fits per configuration. The two tree variants selected the same reported final model and neither beat random search at this budget. That’s a result for this experiment, not a ranking of the methods in general.</p>
+</section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">Where it missed</h2>
+<p>Persistence was better on stable days and on the hottest days. The kernel helped on abrupt cooling, but its average error there was still 6.165°C. Those groups are defined after the fact; they are not signals a forecast system could use to pick a better method in advance.</p>
+<p>This is an archived-data hindcast, not a live forecast. The day’s final high or low may not have been available at a real issuance time. A next step would fix a local issue clock and compare using only data known to have arrived by then.</p>
+<figure style="margin:1.5rem 0"><img src="./weather-error-regimes.png" style="width:100%;height:auto;border-radius:.5rem" alt="Error by weather regime. Persistence leads on stable days; the kernel cuts error during rapid cooling but still misses by more than six degrees Celsius on average."><figcaption>Patterns in the misses matter more than the leaderboard alone.</figcaption></figure>
+</section>
+<section aria-labelledby="role-title"><h2 id="role-title">Why this project</h2><p>I wanted a project that uses real observations, not just a model demo. I chose the next-day question and wanted to see whether a kernel and a smarter search actually earned their complexity. The takeaway I’d keep is simple: compare against something hard to beat, and make it possible to find out you were wrong.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

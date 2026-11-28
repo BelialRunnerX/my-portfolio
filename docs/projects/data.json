@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "slug": "san-marcos-weather",
+    "title": "San Marcos, one day ahead",
+    "summary": "An archived NOAA forecasting experiment: kernel regression beat persistence, but guided tree search did not beat random search."
+  }
+]
