@@ -1,0 +1,690 @@
+{
+  "reference_seen": {
+    "all": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.06145833333333333,
+        "below": 0.05744047619047619,
+        "coverage": 0.8811011904761905,
+        "coverage_ci95": [
+          0.8364583333333333,
+          0.9206845238095238
+        ],
+        "interval_score": 147.38353632593515,
+        "mae": 26.575912349517136,
+        "mean_width": 105.80368271790978
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.057291666666666664,
+        0.03571428571428571
+      ],
+      "rows": 6720,
+      "seasonal": {
+        "above": 0.0630952380952381,
+        "below": 0.04568452380952381,
+        "coverage": 0.8912202380952381,
+        "coverage_ci95": [
+          0.8450892857142858,
+          0.9297619047619048
+        ],
+        "interval_score": 197.1904761904762,
+        "mae": 39.91517857142857,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "dry_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.043137254901960784,
+        "below": 0.047058823529411764,
+        "coverage": 0.9098039215686274,
+        "coverage_ci95": [
+          0.8616228070175439,
+          0.9536458333333333
+        ],
+        "interval_score": 134.44153141557473,
+        "mae": 24.269055851690755,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.045085470085470085,
+        0.05134408602150538
+      ],
+      "rows": 4080,
+      "seasonal": {
+        "above": 0.06568627450980392,
+        "below": 0.027696078431372548,
+        "coverage": 0.9066176470588235,
+        "coverage_ci95": [
+          0.8566666666666667,
+          0.9520114942528736
+        ],
+        "interval_score": 187.52205882352942,
+        "mae": 38.4968137254902,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "holiday": {
+      "nonempty_bootstrap_draws": 1197,
+      "ridge": {
+        "above": 0.0875,
+        "below": 0.1125,
+        "coverage": 0.8,
+        "coverage_ci95": [
+          0.7013888888888888,
+          0.9083333333333333
+        ],
+        "interval_score": 210.90187876367216,
+        "mae": 34.39991316790103,
+        "mean_width": 105.80368271790972
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.08333333333333333,
+        0.09166666666666666
+      ],
+      "rows": 480,
+      "seasonal": {
+        "above": 0.041666666666666664,
+        "below": 0.15416666666666667,
+        "coverage": 0.8041666666666667,
+        "coverage_ci95": [
+          0.6625,
+          0.925
+        ],
+        "interval_score": 278.5625,
+        "mae": 47.954166666666666,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 4
+    },
+    "not_holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.0594551282051282,
+        "below": 0.0532051282051282,
+        "coverage": 0.8873397435897435,
+        "coverage_ci95": [
+          0.8409863945578231,
+          0.9281045751633987
+        ],
+        "interval_score": 142.4975099845708,
+        "mae": 25.974066132718374,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.05770440251572327,
+        0.033484848484848485
+      ],
+      "rows": 6240,
+      "seasonal": {
+        "above": 0.06474358974358975,
+        "below": 0.03733974358974359,
+        "coverage": 0.8979166666666667,
+        "coverage_ci95": [
+          0.8468553459119497,
+          0.9374183006535948
+        ],
+        "interval_score": 190.93108974358975,
+        "mae": 39.29679487179487,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "rain_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.08977272727272727,
+        "below": 0.07348484848484849,
+        "coverage": 0.8367424242424243,
+        "coverage_ci95": [
+          0.7888888888888889,
+          0.8867647058823529
+        ],
+        "interval_score": 167.38481664194688,
+        "mae": 30.141054209794266,
+        "mean_width": 105.80368271790977
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.08373015873015872,
+        0.020689655172413793
+      ],
+      "rows": 2640,
+      "seasonal": {
+        "above": 0.05909090909090909,
+        "below": 0.07348484848484849,
+        "coverage": 0.8674242424242424,
+        "coverage_ci95": [
+          0.8228070175438597,
+          0.9144444444444444
+        ],
+        "interval_score": 212.13257575757575,
+        "mae": 42.10719696969697,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    }
+  },
+  "reference_unseen": {
+    "all": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.07552083333333333,
+        "below": 0.033482142857142856,
+        "coverage": 0.8909970238095238,
+        "coverage_ci95": [
+          0.8258928571428571,
+          0.9375
+        ],
+        "interval_score": 143.19263689953786,
+        "mae": 26.300695121859814,
+        "mean_width": 105.80368271790978
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.0978422619047619,
+        0.11197916666666667
+      ],
+      "rows": 2688,
+      "seasonal": {
+        "above": 0.06584821428571429,
+        "below": 0.050967261904761904,
+        "coverage": 0.8831845238095238,
+        "coverage_ci95": [
+          0.8020833333333334,
+          0.9546130952380952
+        ],
+        "interval_score": 206.68824404761904,
+        "mae": 41.414434523809526,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "dry_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.0625,
+        "below": 0.028799019607843136,
+        "coverage": 0.9087009803921569,
+        "coverage_ci95": [
+          0.8224206349206349,
+          0.9618055555555556
+        ],
+        "interval_score": 137.03918038470655,
+        "mae": 24.65676874637269,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.1112938596491228,
+        0.125
+      ],
+      "rows": 1632,
+      "seasonal": {
+        "above": 0.06801470588235294,
+        "below": 0.03431372549019608,
+        "coverage": 0.897671568627451,
+        "coverage_ci95": [
+          0.8074494949494949,
+          0.9709595959595959
+        ],
+        "interval_score": 199.8296568627451,
+        "mae": 40.38296568627451,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "holiday": {
+      "nonempty_bootstrap_draws": 1190,
+      "ridge": {
+        "above": 0.13020833333333334,
+        "below": 0.046875,
+        "coverage": 0.8229166666666666,
+        "coverage_ci95": [
+          0.7222222222222222,
+          0.9166666666666666
+        ],
+        "interval_score": 167.2804665964234,
+        "mae": 31.725795778834335,
+        "mean_width": 105.80368271790974
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.16666666666666666,
+        0.24305555555555555
+      ],
+      "rows": 192,
+      "seasonal": {
+        "above": 0.057291666666666664,
+        "below": 0.15104166666666666,
+        "coverage": 0.7916666666666666,
+        "coverage_ci95": [
+          0.6041666666666666,
+          0.9375
+        ],
+        "interval_score": 270.6354166666667,
+        "mae": 50.291666666666664,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 4
+    },
+    "not_holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.07131410256410256,
+        "below": 0.03245192307692308,
+        "coverage": 0.8962339743589743,
+        "coverage_ci95": [
+          0.828125,
+          0.941358024691358
+        ],
+        "interval_score": 141.33972692285437,
+        "mae": 25.88337968670793,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.11416666666666667,
+        0.11017628205128205
+      ],
+      "rows": 2496,
+      "seasonal": {
+        "above": 0.06650641025641026,
+        "below": 0.04326923076923077,
+        "coverage": 0.8902243589743589,
+        "coverage_ci95": [
+          0.7986111111111112,
+          0.9625
+        ],
+        "interval_score": 201.76923076923077,
+        "mae": 40.73157051282051,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "rain_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.09564393939393939,
+        "below": 0.04071969696969697,
+        "coverage": 0.8636363636363636,
+        "coverage_ci95": [
+          0.8078703703703703,
+          0.9079861111111112
+        ],
+        "interval_score": 152.70252424064094,
+        "mae": 28.841308611249005,
+        "mean_width": 105.80368271790978
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.10677083333333333,
+        0.0992063492063492
+      ],
+      "rows": 1056,
+      "seasonal": {
+        "above": 0.0625,
+        "below": 0.07670454545454546,
+        "coverage": 0.8607954545454546,
+        "coverage_ci95": [
+          0.7769607843137255,
+          0.9431818181818182
+        ],
+        "interval_score": 217.28787878787878,
+        "mae": 43.00852272727273,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    }
+  },
+  "shifted_seen": {
+    "all": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.2830357142857143,
+        "below": 0.012053571428571429,
+        "coverage": 0.7049107142857143,
+        "coverage_ci95": [
+          0.5901785714285714,
+          0.8029761904761905
+        ],
+        "interval_score": 257.01418255445435,
+        "mae": 40.08514310435531,
+        "mean_width": 105.80312177069524
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.19211309523809525,
+        0.019345238095238096
+      ],
+      "rows": 6720,
+      "seasonal": {
+        "above": 0.19910714285714284,
+        "below": 0.013095238095238096,
+        "coverage": 0.787797619047619,
+        "coverage_ci95": [
+          0.6712797619047619,
+          0.8949404761904762
+        ],
+        "interval_score": 284.17559523809524,
+        "mae": 49.482142857142854,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "dry_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.23431372549019608,
+        "below": 0.00857843137254902,
+        "coverage": 0.7571078431372549,
+        "coverage_ci95": [
+          0.6461111111111111,
+          0.8530092592592593
+        ],
+        "interval_score": 216.63399534081827,
+        "mae": 36.14673708533291,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.15324074074074073,
+        0.06694444444444445
+      ],
+      "rows": 4080,
+      "seasonal": {
+        "above": 0.19852941176470587,
+        "below": 0.005637254901960784,
+        "coverage": 0.7958333333333333,
+        "coverage_ci95": [
+          0.6596354166666667,
+          0.90625
+        ],
+        "interval_score": 280.12745098039215,
+        "mae": 48.71495098039216,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.3194444444444444,
+        "below": 0.034722222222222224,
+        "coverage": 0.6458333333333334,
+        "coverage_ci95": [
+          0.5333333333333333,
+          0.7516666666666667
+        ],
+        "interval_score": 319.81859392493595,
+        "mae": 45.330370767293104,
+        "mean_width": 105.79844721057401
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.255,
+        -0.06875
+      ],
+      "rows": 720,
+      "seasonal": {
+        "above": 0.12222222222222222,
+        "below": 0.06944444444444445,
+        "coverage": 0.8083333333333333,
+        "coverage_ci95": [
+          0.7291666666666666,
+          0.8833333333333333
+        ],
+        "interval_score": 260.0833333333333,
+        "mae": 47.269444444444446,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 6
+    },
+    "not_holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.2786666666666667,
+        "below": 0.009333333333333334,
+        "coverage": 0.712,
+        "coverage_ci95": [
+          0.6045918367346939,
+          0.8169871794871795
+        ],
+        "interval_score": 249.4776531899966,
+        "mae": 39.45571578480278,
+        "mean_width": 105.80368271790981
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.189,
+        0.028833333333333332
+      ],
+      "rows": 6000,
+      "seasonal": {
+        "above": 0.20833333333333334,
+        "below": 0.006333333333333333,
+        "coverage": 0.7853333333333333,
+        "coverage_ci95": [
+          0.6548333333333334,
+          0.8963333333333333
+        ],
+        "interval_score": 287.06666666666666,
+        "mae": 49.74766666666667,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    },
+    "rain_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.35833333333333334,
+        "below": 0.017424242424242425,
+        "coverage": 0.6242424242424243,
+        "coverage_ci95": [
+          0.5155172413793103,
+          0.7450757575757576
+        ],
+        "interval_score": 319.41992643007393,
+        "mae": 46.17177058829903,
+        "mean_width": 105.80225485227277
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.2592261904761905,
+        -0.052941176470588235
+      ],
+      "rows": 2640,
+      "seasonal": {
+        "above": 0.2,
+        "below": 0.02462121212121212,
+        "coverage": 0.7753787878787879,
+        "coverage_ci95": [
+          0.6634615384615384,
+          0.8803571428571428
+        ],
+        "interval_score": 290.4318181818182,
+        "mae": 50.66780303030303,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 20,
+      "weeks_with_rows": 8
+    }
+  },
+  "shifted_unseen": {
+    "all": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.3087797619047619,
+        "below": 0.005208333333333333,
+        "coverage": 0.6860119047619048,
+        "coverage_ci95": [
+          0.5453869047619048,
+          0.8199404761904762
+        ],
+        "interval_score": 259.3017134945133,
+        "mae": 41.85141225590758,
+        "mean_width": 105.80228034987343
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.25223214285714285,
+        0.07254464285714286
+      ],
+      "rows": 2688,
+      "seasonal": {
+        "above": 0.20647321428571427,
+        "below": 0.015625,
+        "coverage": 0.7779017857142857,
+        "coverage_ci95": [
+          0.5978422619047619,
+          0.9348958333333334
+        ],
+        "interval_score": 287.0639880952381,
+        "mae": 49.062127976190474,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "dry_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.27389705882352944,
+        "below": 0.0024509803921568627,
+        "coverage": 0.7236519607843137,
+        "coverage_ci95": [
+          0.5796568627450981,
+          0.8536458333333333
+        ],
+        "interval_score": 222.29491748890194,
+        "mae": 38.46906684995326,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.2449712643678161,
+        0.1244212962962963
+      ],
+      "rows": 1632,
+      "seasonal": {
+        "above": 0.20833333333333334,
+        "below": 0.007352941176470588,
+        "coverage": 0.7843137254901961,
+        "coverage_ci95": [
+          0.571969696969697,
+          0.9634009009009009
+        ],
+        "interval_score": 286.9375,
+        "mae": 49.052083333333336,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.3819444444444444,
+        "below": 0.013888888888888888,
+        "coverage": 0.6041666666666666,
+        "coverage_ci95": [
+          0.4427083333333333,
+          0.75
+        ],
+        "interval_score": 356.33849145964336,
+        "mae": 48.440984558307434,
+        "mean_width": 105.79059394957045
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.3020833333333333,
+        0.015625
+      ],
+      "rows": 288,
+      "seasonal": {
+        "above": 0.14583333333333334,
+        "below": 0.10069444444444445,
+        "coverage": 0.7534722222222222,
+        "coverage_ci95": [
+          0.6588541666666666,
+          0.8472222222222222
+        ],
+        "interval_score": 292.3888888888889,
+        "mae": 51.62847222222222,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 6
+    },
+    "not_holiday": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.3,
+        "below": 0.004166666666666667,
+        "coverage": 0.6958333333333333,
+        "coverage_ci95": [
+          0.5451388888888888,
+          0.8320833333333333
+        ],
+        "interval_score": 247.6573001386977,
+        "mae": 41.06066357961959,
+        "mean_width": 105.8036827179098
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.24799679487179488,
+        0.09583333333333334
+      ],
+      "rows": 2400,
+      "seasonal": {
+        "above": 0.21375,
+        "below": 0.005416666666666667,
+        "coverage": 0.7808333333333334,
+        "coverage_ci95": [
+          0.5918367346938775,
+          0.9481209150326797
+        ],
+        "interval_score": 286.425,
+        "mae": 48.75416666666667,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    },
+    "rain_forecast": {
+      "nonempty_bootstrap_draws": 1200,
+      "ridge": {
+        "above": 0.3626893939393939,
+        "below": 0.00946969696969697,
+        "coverage": 0.6278409090909091,
+        "coverage_ci95": [
+          0.5026881720430108,
+          0.7666666666666667
+        ],
+        "interval_score": 316.49403459409467,
+        "mae": 47.07867333783698,
+        "mean_width": 105.80011305381724
+      },
+      "ridge_minus_seasonal_coverage_ci95": [
+        -0.27807971014492755,
+        0.014705882352941176
+      ],
+      "rows": 1056,
+      "seasonal": {
+        "above": 0.20359848484848486,
+        "below": 0.028409090909090908,
+        "coverage": 0.7679924242424242,
+        "coverage_ci95": [
+          0.6026234567901234,
+          0.9197916666666667
+        ],
+        "interval_score": 287.2594696969697,
+        "mae": 49.077651515151516,
+        "mean_width": 156.0
+      },
+      "sites_with_rows": 8,
+      "weeks_with_rows": 8
+    }
+  }
+}

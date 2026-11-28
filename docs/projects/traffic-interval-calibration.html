@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>When 90% traffic intervals stop covering | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">10 / FORECAST CALIBRATION &amp; DISTRIBUTION SHIFT</p>
+<h1>When 90% traffic intervals stop covering</h1>
+<p>A traffic forecast can have lower average error and still give people less reliable bounds. This benchmark uses a <strong>synthetic network of 28 intersections</strong> to separate two deployment risks: unfamiliar intersections and a later shift in demand.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/traffic-interval-calibration">Runnable code, fitted models and full audit ↗</a></p>
+<section aria-labelledby="setup-title"><h2 id="setup-title">How the intervals were built</h2>
+<p>Both models predict an hourly count one day ahead. The seasonal baseline uses training medians by hour and weekday or weekend. Ridge regression also sees road characteristics, holidays and the prior day’s weather forecast, not realized weather. The first eight weeks fit the center; the next four weeks set a fixed error radius for each model using split conformal calibration.</p>
+<p>The next eight weeks are a reference period; the final eight introduce a simulated demand shift. Eight intersections never appear in training or calibration and are tested in both windows. The 90% target is for an individual forecast, not all hours of the day simultaneously. Exchangeability is not assumed for these correlated, shifting data, so coverage is measured rather than guaranteed.</p></section>
+<section aria-labelledby="result-title"><h2 id="result-title">Narrower bounds came with a trade-off</h2>
+<p>Ridge intervals were about <strong>106 vehicles wide</strong> versus <strong>156</strong> for the seasonal baseline. On familiar sites, ridge covered <strong>88.1%</strong> before the shift and <strong>70.5%</strong> afterward. It covered <strong>89.1%</strong> on new sites before the shift and <strong>68.6%</strong> after. New sites alone did not show an obvious penalty in this simulator; neither method stayed near 90% after the shift.</p>
+<figure style="margin:1.5rem 0"><img src="./traffic-coverage-scenario.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Prediction interval coverage and widths for familiar and new sites before and after the demand shift."><figcaption>Ridge kept lower point error, but that did not keep its narrower intervals calibrated.</figcaption></figure>
+<p>Approximate uncertainty ranges resample whole sites and whole weeks, keeping the two models paired. Coverage gaps between models have intervals crossing zero in all four cells. The run represents one simulated network and shift, not repeated trials or a real deployment.</p></section>
+<section aria-labelledby="slice-title"><h2 id="slice-title">Pooled coverage hid the rain and holiday misses</h2>
+<p>Before the shift at familiar intersections, ridge covered <strong>83.7%</strong> when rain was forecast versus <strong>91.0%</strong> when it was not. Holiday coverage was <strong>80.0%</strong> versus <strong>88.7%</strong> otherwise. The slices overlap, some include only a few weeks, and none carry a separate 90% guarantee.</p>
+<figure style="margin:1.5rem 0"><img src="./traffic-coverage-regime.svg" style="width:100%;height:auto;border-radius:.5rem" alt="Ridge interval coverage by weather forecast and holiday status on familiar sites before the shift."><figcaption>Checking groups separately shows what the pooled percentage can hide.</figcaption></figure>
+<p>In a pilot, I’d monitor upper-bound misses, interval widths, and coverage together, by site cohort and weather. Persistent high-side misses would warrant testing both a refreshed calibration window and a refit on a later untouched period.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

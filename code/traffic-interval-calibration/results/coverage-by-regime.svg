@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 425" role="img" aria-labelledby="title desc">
+<title id="title">Forecast-rain and holiday slices covered less</title><desc id="desc">Synthetic day-ahead counts · Ridge only · Held-out familiar intersections</desc>
+<rect width="960" height="425" fill="#f6f9fc"/>
+<text x="36" y="49" text-anchor="start" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#102132">Forecast-rain and holiday slices covered less</text>
+<text x="36" y="78" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#43586b">Synthetic day-ahead counts · Ridge only · Held-out familiar intersections</text>
+<text x="270.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">40%</text>
+<line x1="270" y1="129" x2="270" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="353.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">50%</text>
+<line x1="353" y1="129" x2="353" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="436.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">60%</text>
+<line x1="436" y1="129" x2="436" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="519.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">70%</text>
+<line x1="519" y1="129" x2="519" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="602.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">80%</text>
+<line x1="602" y1="129" x2="602" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="685.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#43586b">90%</text>
+<line x1="685" y1="129" x2="685" y2="331" stroke="#43586b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="768.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">100%</text>
+<line x1="768" y1="129" x2="768" y2="331" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="835" y="119" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#43586b">Mean width</text>
+<text x="835" y="136" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">(vehicles)</text>
+<text x="36" y="156" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Rain forecast</text>
+<text x="36" y="173" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">2,640 later rows · 8 weeks</text>
+<line x1="592.778" y1="151" x2="674.015" y2="151" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="632.496" cy="151" r="5" fill="#006a88"/>
+<text x="783" y="155" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">83.7%</text>
+<text x="880" y="155" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="182" x2="920" y2="182" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="202" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Dry forecast</text>
+<text x="36" y="219" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">4,080 later rows · 8 weeks</text>
+<line x1="653.147" y1="197" x2="729.526" y2="197" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="693.137" cy="197" r="5" fill="#006a88"/>
+<text x="783" y="201" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">91.0%</text>
+<text x="880" y="201" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="228" x2="920" y2="228" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="248" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Holiday</text>
+<text x="36" y="265" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">480 later rows · 4 weeks</text>
+<line x1="520.153" y1="243" x2="691.917" y2="243" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="602" cy="243" r="5" fill="#006a88"/>
+<text x="783" y="247" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">80.0%</text>
+<text x="880" y="247" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="274" x2="920" y2="274" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="294" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Not a holiday</text>
+<text x="36" y="311" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">6,240 later rows · 8 weeks</text>
+<line x1="636.019" y1="289" x2="708.327" y2="289" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="674.492" cy="289" r="5" fill="#006a88"/>
+<text x="783" y="293" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">88.7%</text>
+<text x="880" y="293" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="320" x2="920" y2="320" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="367" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">All four rows use one pooled radius; these overlapping slices were not calibrated separately.</text>
+<text x="36" y="392" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">Dashed: nominal 90%. Whiskers: crossed site/week bootstrap percentiles; diagnostic only.</text>
+</svg>

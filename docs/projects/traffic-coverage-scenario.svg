@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" role="img" aria-labelledby="title desc">
+<title id="title">Narrower intervals lost coverage after the shift</title><desc id="desc">Synthetic day-ahead counts · All eligible forecasts in each held-out scenario</desc>
+<rect width="960" height="464" fill="#f6f9fc"/>
+<text x="36" y="49" text-anchor="start" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#102132">Narrower intervals lost coverage after the shift</text>
+<text x="36" y="78" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#43586b">Synthetic day-ahead counts · All eligible forecasts in each held-out scenario</text>
+<text x="270.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">40%</text>
+<line x1="270" y1="129" x2="270" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="353.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">50%</text>
+<line x1="353" y1="129" x2="353" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="436.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">60%</text>
+<line x1="436" y1="129" x2="436" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="519.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">70%</text>
+<line x1="519" y1="129" x2="519" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="602.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">80%</text>
+<line x1="602" y1="129" x2="602" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="685.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#43586b">90%</text>
+<line x1="685" y1="129" x2="685" y2="373" stroke="#43586b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="768.0" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">100%</text>
+<line x1="768" y1="129" x2="768" y2="373" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="835" y="119" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#43586b">Mean width</text>
+<text x="835" y="136" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">(vehicles)</text>
+<text x="36" y="161" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Later, familiar sites</text>
+<text x="36" y="180" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">6,720 forecasts</text>
+<line x1="639.424" y1="155" x2="709.702" y2="155" stroke="#92500f" stroke-width="2" stroke-dasharray=""/>
+<rect x="673.213" y="150.5" width="9" height="9" rx="1" fill="#92500f"/>
+<text x="783" y="159" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92500f">89.1%</text>
+<text x="880" y="159" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#92500f">156</text>
+<line x1="632.26" y1="172" x2="702.168" y2="172" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="669.314" cy="172" r="5" fill="#006a88"/>
+<text x="783" y="176" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">88.1%</text>
+<text x="880" y="176" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="191" x2="920" y2="191" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="220" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Later, new sites</text>
+<text x="36" y="239" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">2,688 forecasts</text>
+<line x1="603.729" y1="214" x2="730.329" y2="214" stroke="#92500f" stroke-width="2" stroke-dasharray=""/>
+<rect x="666.543" y="209.5" width="9" height="9" rx="1" fill="#92500f"/>
+<text x="783" y="218" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92500f">88.3%</text>
+<text x="880" y="218" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#92500f">156</text>
+<line x1="623.491" y1="231" x2="716.125" y2="231" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="677.528" cy="231" r="5" fill="#006a88"/>
+<text x="783" y="235" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">89.1%</text>
+<text x="880" y="235" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="250" x2="920" y2="250" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="279" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Shift, familiar sites</text>
+<text x="36" y="298" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">6,720 forecasts</text>
+<line x1="495.162" y1="273" x2="680.801" y2="273" stroke="#92500f" stroke-width="2" stroke-dasharray=""/>
+<rect x="587.372" y="268.5" width="9" height="9" rx="1" fill="#92500f"/>
+<text x="783" y="277" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92500f">78.8%</text>
+<text x="880" y="277" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#92500f">156</text>
+<line x1="427.848" y1="290" x2="604.47" y2="290" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="523.076" cy="290" r="5" fill="#006a88"/>
+<text x="783" y="294" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">70.5%</text>
+<text x="880" y="294" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="309" x2="920" y2="309" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<text x="36" y="338" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#102132">Shift, new sites</text>
+<text x="36" y="357" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#43586b">2,688 forecasts</text>
+<line x1="434.209" y1="332" x2="713.964" y2="332" stroke="#92500f" stroke-width="2" stroke-dasharray=""/>
+<rect x="579.158" y="327.5" width="9" height="9" rx="1" fill="#92500f"/>
+<text x="783" y="336" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92500f">77.8%</text>
+<text x="880" y="336" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#92500f">156</text>
+<line x1="390.671" y1="349" x2="618.551" y2="349" stroke="#006a88" stroke-width="2" stroke-dasharray=""/>
+<circle cx="507.39" cy="349" r="5" fill="#006a88"/>
+<text x="783" y="353" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#006a88">68.6%</text>
+<text x="880" y="353" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#006a88">106</text>
+<line x1="36" y1="368" x2="920" y2="368" stroke="#cdd8e1" stroke-width="1" stroke-dasharray=""/>
+<rect x="37.5" y="402.5" width="9" height="9" rx="1" fill="#92500f"/>
+<text x="55" y="412" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#43586b">Seasonal median</text>
+<circle cx="195" cy="407" r="5" fill="#006a88"/>
+<text x="208" y="412" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#43586b">Ridge</text>
+<text x="36" y="439" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#43586b">Dashed: nominal 90%. Whiskers: crossed site/week bootstrap percentiles; diagnostic only.</text>
+</svg>

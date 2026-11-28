@@ -43,5 +43,10 @@
     "slug": "lunar-crater-spatial-holdout",
     "title": "Can a CNN beat a ring template on unseen terrain?",
     "summary": "A spatial holdout tests how a CNN and a simple template handle simulated craters on new terrain and under different lighting."
+  },
+  {
+    "slug": "traffic-interval-calibration",
+    "title": "When 90% traffic intervals stop covering",
+    "summary": "A one-day-ahead traffic forecast is stress-tested on new intersections and after a simulated demand shift."
   }
 ]
