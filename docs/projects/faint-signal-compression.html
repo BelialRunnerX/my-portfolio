@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>What JPEG takes from a faint signal | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">07 / CONTROLLED EXPERIMENTS &amp; INFORMATION LOSS</p>
+<h1>What JPEG takes from a faint signal</h1>
+<p>An image can look fine after compression and still be harder to measure. I wanted to know how much the detector would lose, and whether pixel entropy could tell me that without running the task.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/faint-signal-compression">Runnable code, fitted models and detailed results ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">Where the detector started losing accuracy</h2>
+<p>In this synthetic grayscale benchmark, a ring-template detector scored <strong>0.823 average precision</strong> on raw images. JPEG 95 barely changed it at 0.822. JPEG 75 was the first tested setting with a clear pointwise drop (0.803, paired difference interval −0.029 to −0.010). Quality 10 reached 0.593.</p>
+<p>The clean-trained and compression-mixed CNNs scored 0.603 and 0.604 at quality 10. There was only one fit of each and no independent evidence that mixed training rescued severe loss.</p>
+<figure style="margin:1.5rem 0"><img src="./compression-detectability.png" style="width:100%;height:auto;border-radius:.5rem" alt="Average precision by JPEG quality for three detectors with matched image controls and bootstrap intervals."><figcaption>Detection performance for matched images at each encoding setting. The first tested decline is specific to this experiment.</figcaption></figure></section>
+<section aria-labelledby="entropy-title"><h2 id="entropy-title">Same entropy, different information for the task</h2>
+<p>Shuffling each raw image’s pixels preserved its exact brightness histogram. Average histogram entropy was <strong>4.919 bits per pixel</strong> both before and after, but template average precision fell from 0.823 to <strong>0.518</strong>. The histogram knows how common each brightness is. It doesn’t know whether those pixels still form a ring.</p>
+<figure style="margin:1.5rem 0"><img src="./compression-entropy.png" style="width:100%;height:auto;border-radius:.5rem" alt="Histogram entropy and encoded size plotted separately. Raw and shuffled images have equal histogram entropy."><figcaption>Marginal entropy and encoded size measure different things. Neither is the information about the label or a measure of channel capacity.</figcaption></figure></section>
+<section aria-labelledby="method-title"><h2 id="method-title">Why the test is paired</h2>
+<p>The benchmark placed dim rings at four contrast levels in synthetic grayscale images. Each condition reused the same detectors and validation-locked thresholds and held-out source images, with 160 independent test parents and eight associated images each. Every variant of a parent stayed in one split. Intervals resampled whole parents rather than pretending each compressed copy was new data.</p>
+<p>Results depend on the generator, the known search region, and the grayscale encoder implementation. I’d compare with a lossless reference and run the downstream detection task before choosing a setting for real data.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>
