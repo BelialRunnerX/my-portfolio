@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>When a river gauge changes behavior | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main"><p class="label">06 / CHANGE-POINT MONITORING</p>
+<h1>When a river gauge changes behavior</h1>
+<p>Can either of two online change detectors spot a sustained shift without paging someone every time a real river rises? I wanted a test that counted missed changes, late detection and false alerts on the same footing.</p>
+<p><a href="https://github.com/BelialRunnerX/my-portfolio/tree/main/code/river-gauge-change-detection">Code, raw data and reproducible results ↗</a></p>
+<section aria-labelledby="result-title"><h2 id="result-title">Neither detector stayed within the alert budget</h2>
+<p>The thresholds were locked on validation with a budget of eight alerts per eligible year. On the untouched 2021–2024 archive, both detectors produced 40 alerts over 1,458 eligible days, or <strong>10.02 per eligible year</strong>. Those are alerts on an unmodified archive, not independently confirmed false alarms.</p>
+<table style="width:100%;border-collapse:collapse;text-align:left"><caption style="text-align:left;margin-bottom:.5rem">160 paired, simulated shift trials on held-out records</caption><thead><tr><th scope="col">Detector</th><th scope="col">Shift detected</th><th scope="col">Matched unmodified hit</th><th scope="col">Mean delay¹</th></tr></thead><tbody><tr><th scope="row">Rolling mean</th><td>70 / 160</td><td>46 / 160</td><td>15.44 d</td></tr><tr><th scope="row">CUSUM</th><td>74 / 160</td><td>46 / 160</td><td>14.91 d</td></tr></tbody></table>
+<p>¹ Restricted mean through day 21, with misses contributing 21 days. CUSUM’s mean advantage was about half a day. A four-year-block sensitivity analysis spanned −1.33 to +0.51 days for CUSUM minus rolling. That’s not enough to justify trading one system for the other.</p>
+<figure style="margin:1.5rem 0"><img src="./river-monitoring.png" style="width:100%;height:auto;border-radius:.5rem" alt="Four panels show an example of change injection, alert budget, detection by injected shift, and delayed or missed detections."><figcaption>Historical background and paired shifts. Small +20% shifts were rarely detected by either method.</figcaption></figure></section>
+<section aria-labelledby="method-title"><h2 id="method-title">Archive first, injections second</h2>
+<p>The <a href="https://waterdata.usgs.gov/monitoring-location/USGS-08170500">USGS San Marcos River station</a> supplied 5,479 daily mean discharge records from 2010 to 2024. The seasonal baseline was fit on 2010–2016 only. Estimated values were left out, not interpolated. Both detectors used the same baseline residuals and alert cooldown, and thresholds were selected using 2017–2020 only.</p>
+<p>Each test scenario replaced discharge with a sustained positive or negative multiplier at a known anchor, then replayed the same anchor without the injection as a control. The first signed alert within 21 days counts as detection. The unmodified comparison keeps normal hydrology from being mistaken for a successful injection detection.</p></section>
+<section aria-labelledby="limits-title"><h2 id="limits-title">The next test is operational</h2><p>These were simulated measurement shifts on one historical gauge, not labeled sensor faults, floods or real-time data. I’d want independent fault records and a held-out second station before relying on either threshold.</p></section></main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

@@ -23,5 +23,10 @@
     "slug": "machine-sound-split-audit",
     "title": "The machine-fault model that aced the wrong test",
     "summary": "A fault-audio classifier still had a perfect score after the fault was removed. Grouped tests exposed why."
+  },
+  {
+    "slug": "river-gauge-change-detection",
+    "title": "When a river gauge changes behavior",
+    "summary": "On 15 years of USGS records, two change detectors exceeded an alert budget calibrated on earlier years."
   }
 ]

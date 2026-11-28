@@ -1,0 +1,736 @@
+{
+  "archive_days": 5479,
+  "excluded": 29,
+  "coefficients": [
+    5.130988135095392,
+    0.043092511169389065,
+    -0.0503363072922251,
+    -0.029854752195769156,
+    0.047304408852005216
+  ],
+  "center": -0.01913835875553005,
+  "scale": 0.5158712207881334,
+  "rough_cutoff": 0.010480174400184571,
+  "budget": 8,
+  "methods": {
+    "rolling": {
+      "locked": {
+        "threshold": 0.5,
+        "alerts": 24,
+        "rate": 6.020604395604396,
+        "n": 160,
+        "hits": 82,
+        "misses": 78,
+        "matched_null_hits": 26,
+        "net_hit_rate": 0.35,
+        "restricted_mean_delay": 13.2
+      },
+      "calibration": [
+        {
+          "threshold": 0.5,
+          "alerts": 24,
+          "rate": 6.020604395604396,
+          "n": 160,
+          "hits": 82,
+          "misses": 78,
+          "matched_null_hits": 26,
+          "net_hit_rate": 0.35,
+          "restricted_mean_delay": 13.2
+        },
+        {
+          "threshold": 0.6,
+          "alerts": 17,
+          "rate": 4.26459478021978,
+          "n": 160,
+          "hits": 73,
+          "misses": 87,
+          "matched_null_hits": 22,
+          "net_hit_rate": 0.31875,
+          "restricted_mean_delay": 13.79375
+        },
+        {
+          "threshold": 0.7,
+          "alerts": 14,
+          "rate": 3.512019230769231,
+          "n": 160,
+          "hits": 68,
+          "misses": 92,
+          "matched_null_hits": 18,
+          "net_hit_rate": 0.3125,
+          "restricted_mean_delay": 14.84375
+        },
+        {
+          "threshold": 0.8,
+          "alerts": 7,
+          "rate": 1.7560096153846154,
+          "n": 160,
+          "hits": 55,
+          "misses": 105,
+          "matched_null_hits": 8,
+          "net_hit_rate": 0.29375,
+          "restricted_mean_delay": 15.5
+        },
+        {
+          "threshold": 0.9,
+          "alerts": 1,
+          "rate": 0.2508585164835165,
+          "n": 160,
+          "hits": 48,
+          "misses": 112,
+          "matched_null_hits": 2,
+          "net_hit_rate": 0.2875,
+          "restricted_mean_delay": 16.1125
+        },
+        {
+          "threshold": 1.0,
+          "alerts": 1,
+          "rate": 0.2508585164835165,
+          "n": 160,
+          "hits": 41,
+          "misses": 119,
+          "matched_null_hits": 2,
+          "net_hit_rate": 0.24375,
+          "restricted_mean_delay": 17.025
+        },
+        {
+          "threshold": 1.1,
+          "alerts": 1,
+          "rate": 0.2508585164835165,
+          "n": 160,
+          "hits": 30,
+          "misses": 130,
+          "matched_null_hits": 2,
+          "net_hit_rate": 0.175,
+          "restricted_mean_delay": 18.25625
+        },
+        {
+          "threshold": 1.2,
+          "alerts": 1,
+          "rate": 0.2508585164835165,
+          "n": 160,
+          "hits": 20,
+          "misses": 140,
+          "matched_null_hits": 2,
+          "net_hit_rate": 0.1125,
+          "restricted_mean_delay": 19.1375
+        },
+        {
+          "threshold": 1.3,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 13,
+          "misses": 147,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.08125,
+          "restricted_mean_delay": 19.91875
+        },
+        {
+          "threshold": 1.4,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 8,
+          "misses": 152,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.05,
+          "restricted_mean_delay": 20.38125
+        },
+        {
+          "threshold": 1.5,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 2,
+          "misses": 158,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0125,
+          "restricted_mean_delay": 20.83125
+        },
+        {
+          "threshold": 1.6,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 1,
+          "misses": 159,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.00625,
+          "restricted_mean_delay": 20.9125
+        },
+        {
+          "threshold": 1.7,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 1,
+          "misses": 159,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.00625,
+          "restricted_mean_delay": 20.925
+        },
+        {
+          "threshold": 1.8,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 1,
+          "misses": 159,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.00625,
+          "restricted_mean_delay": 20.9375
+        },
+        {
+          "threshold": 1.9,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.0,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.1,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.2,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.3,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.4,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.5,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.6,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.7,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.8,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 2.9,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        },
+        {
+          "threshold": 3.0,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        }
+      ],
+      "test": {
+        "eligible_days": 1458,
+        "alerts": 40,
+        "rate": 10.020576131687243,
+        "by_year": {
+          "2021": {
+            "alerts": 7,
+            "eligible_days": 362
+          },
+          "2022": {
+            "alerts": 9,
+            "eligible_days": 365
+          },
+          "2023": {
+            "alerts": 13,
+            "eligible_days": 365
+          },
+          "2024": {
+            "alerts": 11,
+            "eligible_days": 366
+          }
+        },
+        "overall": {
+          "n": 160,
+          "hits": 70,
+          "misses": 90,
+          "matched_null_hits": 46,
+          "net_hit_rate": 0.15,
+          "restricted_mean_delay": 15.4375
+        },
+        "by_shift": {
+          "-0.35": {
+            "n": 40,
+            "hits": 31,
+            "misses": 9,
+            "matched_null_hits": 21,
+            "net_hit_rate": 0.25,
+            "restricted_mean_delay": 10.675
+          },
+          "-0.2": {
+            "n": 40,
+            "hits": 26,
+            "misses": 14,
+            "matched_null_hits": 21,
+            "net_hit_rate": 0.125,
+            "restricted_mean_delay": 13.325
+          },
+          "0.2": {
+            "n": 40,
+            "hits": 4,
+            "misses": 36,
+            "matched_null_hits": 2,
+            "net_hit_rate": 0.05,
+            "restricted_mean_delay": 19.95
+          },
+          "0.35": {
+            "n": 40,
+            "hits": 9,
+            "misses": 31,
+            "matched_null_hits": 2,
+            "net_hit_rate": 0.175,
+            "restricted_mean_delay": 17.8
+          }
+        },
+        "by_roughness": {
+          "quiet": {
+            "n": 32,
+            "hits": 14,
+            "misses": 18,
+            "matched_null_hits": 14,
+            "net_hit_rate": 0.0,
+            "restricted_mean_delay": 17.4375
+          },
+          "rough": {
+            "n": 128,
+            "hits": 56,
+            "misses": 72,
+            "matched_null_hits": 32,
+            "net_hit_rate": 0.1875,
+            "restricted_mean_delay": 14.9375
+          }
+        }
+      }
+    },
+    "cusum": {
+      "locked": {
+        "threshold": 1.0,
+        "alerts": 27,
+        "rate": 6.773179945054945,
+        "n": 160,
+        "hits": 86,
+        "misses": 74,
+        "matched_null_hits": 30,
+        "net_hit_rate": 0.35,
+        "restricted_mean_delay": 12.7875
+      },
+      "calibration": [
+        {
+          "threshold": 1.0,
+          "alerts": 27,
+          "rate": 6.773179945054945,
+          "n": 160,
+          "hits": 86,
+          "misses": 74,
+          "matched_null_hits": 30,
+          "net_hit_rate": 0.35,
+          "restricted_mean_delay": 12.7875
+        },
+        {
+          "threshold": 2.0,
+          "alerts": 25,
+          "rate": 6.271462912087912,
+          "n": 160,
+          "hits": 78,
+          "misses": 82,
+          "matched_null_hits": 22,
+          "net_hit_rate": 0.35,
+          "restricted_mean_delay": 14.75625
+        },
+        {
+          "threshold": 3.0,
+          "alerts": 21,
+          "rate": 5.268028846153846,
+          "n": 160,
+          "hits": 77,
+          "misses": 83,
+          "matched_null_hits": 26,
+          "net_hit_rate": 0.31875,
+          "restricted_mean_delay": 14.65
+        },
+        {
+          "threshold": 4.0,
+          "alerts": 19,
+          "rate": 4.766311813186813,
+          "n": 160,
+          "hits": 75,
+          "misses": 85,
+          "matched_null_hits": 26,
+          "net_hit_rate": 0.30625,
+          "restricted_mean_delay": 15.21875
+        },
+        {
+          "threshold": 5.0,
+          "alerts": 17,
+          "rate": 4.26459478021978,
+          "n": 160,
+          "hits": 75,
+          "misses": 85,
+          "matched_null_hits": 24,
+          "net_hit_rate": 0.31875,
+          "restricted_mean_delay": 15.99375
+        },
+        {
+          "threshold": 6.0,
+          "alerts": 16,
+          "rate": 4.013736263736264,
+          "n": 160,
+          "hits": 50,
+          "misses": 110,
+          "matched_null_hits": 4,
+          "net_hit_rate": 0.2875,
+          "restricted_mean_delay": 17.65
+        },
+        {
+          "threshold": 8.0,
+          "alerts": 13,
+          "rate": 3.2611607142857144,
+          "n": 160,
+          "hits": 61,
+          "misses": 99,
+          "matched_null_hits": 20,
+          "net_hit_rate": 0.25625,
+          "restricted_mean_delay": 16.70625
+        },
+        {
+          "threshold": 10.0,
+          "alerts": 12,
+          "rate": 3.010302197802198,
+          "n": 160,
+          "hits": 44,
+          "misses": 116,
+          "matched_null_hits": 12,
+          "net_hit_rate": 0.2,
+          "restricted_mean_delay": 18.2875
+        },
+        {
+          "threshold": 12.0,
+          "alerts": 9,
+          "rate": 2.2577266483516483,
+          "n": 160,
+          "hits": 38,
+          "misses": 122,
+          "matched_null_hits": 8,
+          "net_hit_rate": 0.1875,
+          "restricted_mean_delay": 18.7
+        },
+        {
+          "threshold": 16.0,
+          "alerts": 8,
+          "rate": 2.006868131868132,
+          "n": 160,
+          "hits": 27,
+          "misses": 133,
+          "matched_null_hits": 8,
+          "net_hit_rate": 0.11875,
+          "restricted_mean_delay": 19.33125
+        },
+        {
+          "threshold": 20.0,
+          "alerts": 7,
+          "rate": 1.7560096153846154,
+          "n": 160,
+          "hits": 23,
+          "misses": 137,
+          "matched_null_hits": 6,
+          "net_hit_rate": 0.10625,
+          "restricted_mean_delay": 19.6875
+        },
+        {
+          "threshold": 24.0,
+          "alerts": 5,
+          "rate": 1.2542925824175823,
+          "n": 160,
+          "hits": 22,
+          "misses": 138,
+          "matched_null_hits": 10,
+          "net_hit_rate": 0.075,
+          "restricted_mean_delay": 19.225
+        },
+        {
+          "threshold": 30.0,
+          "alerts": 4,
+          "rate": 1.003434065934066,
+          "n": 160,
+          "hits": 21,
+          "misses": 139,
+          "matched_null_hits": 2,
+          "net_hit_rate": 0.11875,
+          "restricted_mean_delay": 19.5875
+        },
+        {
+          "threshold": 36.0,
+          "alerts": 3,
+          "rate": 0.7525755494505495,
+          "n": 160,
+          "hits": 14,
+          "misses": 146,
+          "matched_null_hits": 4,
+          "net_hit_rate": 0.0625,
+          "restricted_mean_delay": 19.9875
+        },
+        {
+          "threshold": 45.0,
+          "alerts": 2,
+          "rate": 0.501717032967033,
+          "n": 160,
+          "hits": 4,
+          "misses": 156,
+          "matched_null_hits": 4,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 20.675
+        },
+        {
+          "threshold": 60.0,
+          "alerts": 2,
+          "rate": 0.501717032967033,
+          "n": 160,
+          "hits": 6,
+          "misses": 154,
+          "matched_null_hits": 4,
+          "net_hit_rate": 0.0125,
+          "restricted_mean_delay": 20.575
+        },
+        {
+          "threshold": 90.0,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 4,
+          "misses": 156,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.025,
+          "restricted_mean_delay": 20.8
+        },
+        {
+          "threshold": 120.0,
+          "alerts": 0,
+          "rate": 0.0,
+          "n": 160,
+          "hits": 0,
+          "misses": 160,
+          "matched_null_hits": 0,
+          "net_hit_rate": 0.0,
+          "restricted_mean_delay": 21.0
+        }
+      ],
+      "test": {
+        "eligible_days": 1458,
+        "alerts": 40,
+        "rate": 10.020576131687243,
+        "by_year": {
+          "2021": {
+            "alerts": 7,
+            "eligible_days": 362
+          },
+          "2022": {
+            "alerts": 9,
+            "eligible_days": 365
+          },
+          "2023": {
+            "alerts": 13,
+            "eligible_days": 365
+          },
+          "2024": {
+            "alerts": 11,
+            "eligible_days": 366
+          }
+        },
+        "overall": {
+          "n": 160,
+          "hits": 74,
+          "misses": 86,
+          "matched_null_hits": 46,
+          "net_hit_rate": 0.175,
+          "restricted_mean_delay": 14.9125
+        },
+        "by_shift": {
+          "-0.35": {
+            "n": 40,
+            "hits": 31,
+            "misses": 9,
+            "matched_null_hits": 21,
+            "net_hit_rate": 0.25,
+            "restricted_mean_delay": 10.225
+          },
+          "-0.2": {
+            "n": 40,
+            "hits": 29,
+            "misses": 11,
+            "matched_null_hits": 21,
+            "net_hit_rate": 0.2,
+            "restricted_mean_delay": 12.325
+          },
+          "0.2": {
+            "n": 40,
+            "hits": 4,
+            "misses": 36,
+            "matched_null_hits": 2,
+            "net_hit_rate": 0.05,
+            "restricted_mean_delay": 19.825
+          },
+          "0.35": {
+            "n": 40,
+            "hits": 10,
+            "misses": 30,
+            "matched_null_hits": 2,
+            "net_hit_rate": 0.2,
+            "restricted_mean_delay": 17.275
+          }
+        },
+        "by_roughness": {
+          "quiet": {
+            "n": 32,
+            "hits": 14,
+            "misses": 18,
+            "matched_null_hits": 14,
+            "net_hit_rate": 0.0,
+            "restricted_mean_delay": 16.4375
+          },
+          "rough": {
+            "n": 128,
+            "hits": 60,
+            "misses": 68,
+            "matched_null_hits": 32,
+            "net_hit_rate": 0.21875,
+            "restricted_mean_delay": 14.53125
+          }
+        }
+      }
+    }
+  },
+  "paired_year_blocks": {
+    "resamples": 2000,
+    "year_effects": {
+      "2021": [
+        0.08333333333333333,
+        -1.5277777777777777
+      ],
+      "2022": [
+        0.0,
+        -0.8409090909090909
+      ],
+      "2023": [
+        0.0,
+        -0.8
+      ],
+      "2024": [
+        0.025,
+        1.0
+      ]
+    },
+    "estimate": [
+      0.025,
+      -0.525
+    ],
+    "percentiles": [
+      [
+        0.0,
+        -1.3289473684210527
+      ],
+      [
+        0.060810810810810814,
+        0.5060975609756098
+      ]
+    ],
+    "columns": [
+      "CUSUM minus rolling net hit rate",
+      "CUSUM minus rolling restricted mean delay days"
+    ]
+  }
+}
