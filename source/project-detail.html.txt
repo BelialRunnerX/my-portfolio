@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b20">
+<title>{{Project title}} | Dylan Hooper</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame header-inner">
+<a class="brand" href="../"><img src="../assets/mark.svg" width="30" height="30" alt="">Dylan Hooper</a>
+<nav aria-label="Main"><a href="../#about">About</a><a href="../#projects">Projects</a></nav>
+</div></header>
+<main class="frame detail" id="main">
+<p class="label">Project notes</p>
+<h1>{{Project title}}</h1>
+<p>{{Short factual description}}</p>
+<section aria-labelledby="role-title"><h2 id="role-title">My role</h2><p>{{What I contributed and where I collaborated}}</p></section>
+<section aria-labelledby="result-title"><h2 id="result-title">What came out of it</h2><p>{{Result, links and relevant caveats}}</p></section>
+</main>
+<footer class="top footer"><div class="frame header-inner"><span>Dylan Hooper <span class="foot-divider">/</span> Personal portfolio</span><a href="../#projects">Back to projects ↖</a></div></footer>
+</body>
+</html>

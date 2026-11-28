@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+<defs>
+<radialGradient id="field"><stop stop-color="#25474b"/><stop offset="1" stop-color="#0d181d"/></radialGradient>
+<radialGradient id="world" cx=".35" cy=".25" r=".85"><stop stop-color="#8ccec0"/><stop offset=".57" stop-color="#3f7473"/><stop offset="1" stop-color="#14262e"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#9ac9be" stroke-opacity=".11"/></pattern>
+<clipPath id="planet"><circle cx="331" cy="246" r="114"/></clipPath>
+</defs>
+<rect width="640" height="520" fill="url(#field)"/><rect width="640" height="520" fill="url(#grid)"/>
+<path d="M18 43V18h25m554 0h25v25M18 477v25h25m554 0h25v-25" stroke="#90b8b0" opacity=".68"/>
+<g fill="#b9d5c9"><circle cx="71" cy="112" r="2"/><circle cx="145" cy="186" r="1.5"/><circle cx="209" cy="83" r="2.5"/><circle cx="262" cy="120" r="1.3"/><circle cx="427" cy="91" r="2"/><circle cx="534" cy="101" r="1.5"/><circle cx="567" cy="220" r="2.4"/><circle cx="470" cy="402" r="1.5"/><circle cx="552" cy="440" r="2"/><circle cx="366" cy="440" r="1.2"/><circle cx="139" cy="427" r="2"/><circle cx="85" cy="301" r="1.5"/><circle cx="221" cy="372" r="2"/></g>
+<path d="M209 73v20m-10-10h20m348 127v20m-10-10h20M139 419v16m-8-8h16" stroke="#91b5ad" opacity=".65"/>
+<ellipse cx="331" cy="246" rx="227" ry="91" transform="rotate(-22 331 246)" stroke="#7edcca" stroke-width="1" stroke-dasharray="2 5" opacity=".7"/>
+<circle cx="331" cy="246" r="114" fill="url(#world)" stroke="#aee2d3"/>
+<g clip-path="url(#planet)" stroke="#a5d0bc" opacity=".34"><path d="M192 221c110 41 173-10 282-20M188 258c125 31 178-18 293-24M190 288c133 25 177-23 285-20m-277 37c96 20 158-22 260-21m-245 48c85 4 136-24 225-27m-192 46c67-3 126-25 178-27m-231-124c91 29 195-29 265-22m-236-13c95 10 156-30 213-20" stroke-width="2"/></g>
+<path d="M120 310c8 32 104 32 220-3s202-90 194-122" stroke="#a4e1ce" stroke-width="1.4" opacity=".83"/>
+<circle cx="511" cy="170" r="6" fill="#d5ecbd"/>
+<path d="M503 170h16m-8-8v16" stroke="#d5ecbd"/><path d="M56 458h100M56 450v8m25-5v5m25-8v8m25-5v5m25-8v8" stroke="#9dc8bb" opacity=".72"/>
+</svg>
